@@ -1,0 +1,28 @@
+{
+  "status": "incomplete",
+  "denominator": 40,
+  "first_recorded": 40,
+  "first_resolved": 36,
+  "first_correct": 36,
+  "cumulative_correct": 36,
+  "first_attempt_pct": null,
+  "cumulative_two_attempt_pct": null,
+  "pending": {
+    "C13": "manual_review",
+    "C25": "manual_review",
+    "C31": "manual_review",
+    "C36": "manual_review"
+  },
+  "engineering_verification": {
+    "session": "engineering-40-01",
+    "classification": "pre-acceptance engineering verification",
+    "endorsement_date": "2026-11-26",
+    "recorded_at_utc": "2026-11-27T03:51:41+00:00",
+    "dataset_sha256": "5768a58beadb4a48b05201f3da486e7bbd5e8da2f16c9219da1696d646d617c1",
+    "first_attempt_threshold_pct": 90,
+    "cumulative_threshold_pct": 95,
+    "thresholds_frozen": true,
+    "manager_confirmation": "outstanding",
+    "pilot_session": "printed-pilot-01"
+  }
+}
