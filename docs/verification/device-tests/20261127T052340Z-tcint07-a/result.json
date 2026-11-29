@@ -1,0 +1,174 @@
+{
+  "check": "tcint07-a",
+  "overall": "PASS",
+  "finished_utc": "20261127T053129Z",
+  "rows": [
+    {
+      "verdict": "PASS",
+      "name": "the result screen appeared within 40 s of tapping Confirm",
+      "detail": ""
+    },
+    {
+      "verdict": "OBSERVED",
+      "name": "PR-04 responsiveness around Confirm",
+      "detail": "frames 7, janky 3 (42.86%), p95 89.0 ms, skipped-frame messages 0 (largest 0), tap to result about 2.5 s including adb overhead"
+    },
+    {
+      "verdict": "PASS",
+      "name": "no ANR and no crash in the log during Confirm",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "no GHDL-like process seen during Confirm",
+      "detail": "10 process-list polls about every 0.25 s; shorter-lived processes could be missed"
+    },
+    {
+      "verdict": "PASS",
+      "name": "the approved circuit file was saved (one new file in the app's ir folder)",
+      "detail": "logic_gates_20261127_013115.json"
+    },
+    {
+      "verdict": "PASS",
+      "name": "result screen: VHDL generated",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "result screen: the notice that the app has not verified the VHDL with GHDL",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "one new .vhd saved in the app",
+      "detail": "circuit_20261127_0130.vhd"
+    },
+    {
+      "verdict": "PASS",
+      "name": "result screen offers 'Save .vhd copy\u2026'",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "saved circuit file has irVersion 1",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "saved circuit is functionally the reference circuit C01 (truth table up to port names)",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "phone VHDL simulates to the saved IR's truth table (GHDL, all input combinations)",
+      "detail": "4 combinations"
+    }
+  ],
+  "state_before": {
+    "ir": [
+      "logic_gates_20261126_062730.json",
+      "logic_gates_20261126_113752.json",
+      "logic_gates_20261126_120913.json",
+      "logic_gates_20261126_211955.json",
+      "logic_gates_20261126_212249.json",
+      "logic_gates_20261126_212614.json",
+      "logic_gates_20261126_225634.json",
+      "logic_gates_20261126_232142.json",
+      "logic_gates_20261126_233143.json",
+      "logic_gates_20261126_233300.json",
+      "logic_gates_20261126_233358.json",
+      "logic_gates_20261126_233512.json",
+      "logic_gates_20261126_233601.json",
+      "logic_gates_20261126_234058.json",
+      "logic_gates_20261126_234143.json",
+      "logic_gates_20261126_234210.json",
+      "logic_gates_20261126_234305.json",
+      "logic_gates_20261126_234411.json"
+    ],
+    "vhdl": [
+      "c38.vhd",
+      "c38_2.vhd",
+      "c39.vhd",
+      "circuit_20261126_2256.vhd",
+      "circuit_20261126_2321.vhd",
+      "circuit_20261126_2331.vhd",
+      "circuit_20261126_2332.vhd",
+      "circuit_20261126_2333.vhd",
+      "circuit_20261126_2335.vhd",
+      "circuit_20261126_2335_2.vhd",
+      "circuit_20261126_2340.vhd",
+      "circuit_20261126_2341.vhd",
+      "circuit_20261126_2342.vhd",
+      "circuit_20261126_2343.vhd",
+      "circuit_20261126_2344.vhd",
+      "pilot_01.vhd",
+      "pilot_02.vhd",
+      "pilot_04.vhd"
+    ]
+  },
+  "a_responsiveness": {
+    "tap_to_result_wall_s": 2.51,
+    "total_frames": 7,
+    "janky_frames": 3,
+    "janky_percent": 42.86,
+    "p50_ms": 7.0,
+    "p90_ms": 89.0,
+    "p95_ms": 89.0,
+    "p99_ms": 89.0,
+    "slow_ui_thread": 2,
+    "missed_vsync": 2,
+    "skipped_frame_messages": 0,
+    "largest_skip": 0,
+    "anr": false,
+    "fatal": false
+  },
+  "a_processes": {
+    "polls": 10,
+    "distinct_processes": 736,
+    "ghdl_like": []
+  },
+  "state_after": {
+    "ir": [
+      "logic_gates_20261126_062730.json",
+      "logic_gates_20261126_113752.json",
+      "logic_gates_20261126_120913.json",
+      "logic_gates_20261126_211955.json",
+      "logic_gates_20261126_212249.json",
+      "logic_gates_20261126_212614.json",
+      "logic_gates_20261126_225634.json",
+      "logic_gates_20261126_232142.json",
+      "logic_gates_20261126_233143.json",
+      "logic_gates_20261126_233300.json",
+      "logic_gates_20261126_233358.json",
+      "logic_gates_20261126_233512.json",
+      "logic_gates_20261126_233601.json",
+      "logic_gates_20261126_234058.json",
+      "logic_gates_20261126_234143.json",
+      "logic_gates_20261126_234210.json",
+      "logic_gates_20261126_234305.json",
+      "logic_gates_20261126_234411.json",
+      "logic_gates_20261127_013115.json"
+    ],
+    "vhdl": [
+      "c38.vhd",
+      "c38_2.vhd",
+      "c39.vhd",
+      "circuit_20261126_2256.vhd",
+      "circuit_20261126_2321.vhd",
+      "circuit_20261126_2331.vhd",
+      "circuit_20261126_2332.vhd",
+      "circuit_20261126_2333.vhd",
+      "circuit_20261126_2335.vhd",
+      "circuit_20261126_2335_2.vhd",
+      "circuit_20261126_2340.vhd",
+      "circuit_20261126_2341.vhd",
+      "circuit_20261126_2342.vhd",
+      "circuit_20261126_2343.vhd",
+      "circuit_20261126_2344.vhd",
+      "circuit_20261127_0130.vhd",
+      "pilot_01.vhd",
+      "pilot_02.vhd",
+      "pilot_04.vhd"
+    ]
+  }
+}
