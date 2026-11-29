@@ -1,0 +1,277 @@
+{
+  "status": "correct",
+  "differences": [],
+  "suggested_map": {
+    "G1": "node_1",
+    "G2": "node_2",
+    "G3": "node_3",
+    "G4": "node_4",
+    "I1": "PORT:in_a",
+    "I2": "PORT:in_b",
+    "I3": "PORT:in_c",
+    "I4": "PORT:in_d",
+    "O1": "PORT:out_z"
+  },
+  "correspondence": "verified operator mapping",
+  "physical_evidence": {
+    "method": "still-overlay-projective-v1",
+    "status": "insufficient",
+    "proposed_map": {},
+    "complete_proposal": false,
+    "reasons": [
+      "No board projection consistently matches all oriented markers"
+    ],
+    "markers": [
+      {
+        "reported_id": 0,
+        "reported_center_px": [
+          584.8,
+          74.5
+        ],
+        "reported_mean_side_px": 76.8,
+        "outline_px": [
+          [
+            546.1475125149431,
+            38.0
+          ],
+          [
+            627.1177518837677,
+            38.0
+          ],
+          [
+            622.9214816741849,
+            111.0
+          ],
+          [
+            542.8336892571759,
+            111.0
+          ]
+        ],
+        "side_lengths_px": [
+          80.97023936882465,
+          73.12050795551022,
+          80.08779241700893,
+          73.0751765278998
+        ],
+        "printed_id": 0,
+        "corners_tl_tr_br_bl_px": [
+          [
+            546.1475125149431,
+            38.0
+          ],
+          [
+            627.1177518837677,
+            38.0
+          ],
+          [
+            622.9214816741849,
+            111.0
+          ],
+          [
+            542.8336892571759,
+            111.0
+          ]
+        ],
+        "clockwise_deg": 0.0
+      },
+      {
+        "reported_id": 1,
+        "reported_center_px": [
+          895.8,
+          711.8
+        ],
+        "reported_mean_side_px": 89.0,
+        "outline_px": [
+          [
+            851.5,
+            668.0514226396799
+          ],
+          [
+            940.4488414639972,
+            665.9170552167948
+          ],
+          [
+            940.484559130304,
+            756.49796475125
+          ],
+          [
+            851.5,
+            756.5020359551976
+          ]
+        ],
+        "side_lengths_px": [
+          88.9744453316972,
+          90.58091657651104,
+          88.98455922343643,
+          88.45061331551767
+        ],
+        "printed_id": 1,
+        "corners_tl_tr_br_bl_px": [
+          [
+            851.5,
+            668.0514226396799
+          ],
+          [
+            940.4488414639972,
+            665.9170552167948
+          ],
+          [
+            940.484559130304,
+            756.49796475125
+          ],
+          [
+            851.5,
+            756.5020359551976
+          ]
+        ],
+        "clockwise_deg": -1.374574199396791
+      },
+      {
+        "reported_id": 3,
+        "reported_center_px": [
+          1228.8,
+          369.5
+        ],
+        "reported_mean_side_px": 82.3,
+        "outline_px": [
+          [
+            1184.8135902311049,
+            329.5011806380093
+          ],
+          [
+            1268.9261296160184,
+            329.4988266462475
+          ],
+          [
+            1273.1805055423279,
+            409.4988591150617
+          ],
+          [
+            1188.1109994703656,
+            409.5011330927701
+          ]
+        ],
+        "side_lengths_px": [
+          84.11253941785326,
+          80.11307577127273,
+          85.06950610235486,
+          80.06787933032288
+        ],
+        "printed_id": 3,
+        "corners_tl_tr_br_bl_px": [
+          [
+            1184.8135902311049,
+            329.5011806380093
+          ],
+          [
+            1268.9261296160184,
+            329.4988266462475
+          ],
+          [
+            1273.1805055423279,
+            409.4988591150617
+          ],
+          [
+            1188.1109994703656,
+            409.5011330927701
+          ]
+        ],
+        "clockwise_deg": -0.001603492106076632
+      },
+      {
+        "reported_id": 2,
+        "reported_center_px": [
+          1557.0,
+          366.0
+        ],
+        "reported_mean_side_px": 81.2,
+        "outline_px": [
+          [
+            1512.0289076949286,
+            326.50125965580384
+          ],
+          [
+            1594.0293796251312,
+            326.4987385521531
+          ],
+          [
+            1603.1065661782936,
+            405.4988215965107
+          ],
+          [
+            1518.8486137629475,
+            405.5011796578332
+          ]
+        ],
+        "side_lengths_px": [
+          82.00047196895825,
+          79.51986190088807,
+          84.25795244834276,
+          79.29373084412921
+        ],
+        "printed_id": 2,
+        "corners_tl_tr_br_bl_px": [
+          [
+            1512.0289076949286,
+            326.50125965580384
+          ],
+          [
+            1594.0293796251312,
+            326.4987385521531
+          ],
+          [
+            1603.1065661782936,
+            405.4988215965107
+          ],
+          [
+            1518.8486137629475,
+            405.5011796578332
+          ]
+        ],
+        "clockwise_deg": -0.0017615581405387775
+      }
+    ],
+    "marker_size": {
+      "status": "meets_minimum",
+      "minimum_required_px": 40.0,
+      "shortest_detected_side_px": 73.0751765278998,
+      "outline_tolerance_px": 1.5,
+      "smallest_reported_mean_px": 76.8,
+      "complete_outlines": true
+    },
+    "image_size_px": [
+      2048,
+      850
+    ],
+    "observed_external_endpoints_px": {
+      "PORT:in_a": [
+        390.0,
+        53.0
+      ],
+      "PORT:in_b": [
+        386.0,
+        98.0
+      ],
+      "PORT:in_c": [
+        330.0,
+        664.0
+      ],
+      "PORT:in_d": [
+        323.0,
+        747.0
+      ],
+      "PORT:out_z": [
+        1759.0,
+        366.0
+      ]
+    }
+  },
+  "requires_operator_mapping": false,
+  "recognition": "correct",
+  "procedure": "met",
+  "decision": "correct",
+  "capture_conditions": "met",
+  "notes": "",
+  "capture_id": "72a291bc-0ff7-4153-accf-ad25775f3779",
+  "timing_reports": 1
+}
