@@ -1,0 +1,47 @@
+{
+  "check": "permission",
+  "overall": "PASS (manual items pending your judgement)",
+  "finished_utc": "20261127T055316Z",
+  "rows": [
+    {
+      "verdict": "OBSERVED",
+      "name": "the system permission dialog appeared and Don't allow was tapped",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "clear explanation shown when the camera permission is off",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "corrective action shown",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "an 'Open app settings' button is offered",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "capture and approval controls are not offered",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "no crash and no ANR while the permission is off",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "after the grant the app starts normally (permission screen gone)",
+      "detail": ""
+    },
+    {
+      "verdict": "MANUAL",
+      "name": "OpenCV load failure",
+      "detail": "cannot be induced on the device; see the code path in MainActivity.kt (ProblemScreen) and record as inspected"
+    }
+  ]
+}
