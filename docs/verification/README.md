@@ -14,9 +14,12 @@ Selected historical verification records for AruCoGate, collected 26–28 Novemb
 ## Additional device and integration evidence
 
 - [Device test execution records and screenshots](device-tests/README.md).
-- [Engineering per-circuit results](recognition/engineering/results.csv) and [pilot per-circuit results](recognition/pilot/results.csv). References to individual case directories in these historical CSV files are original relative paths and may not resolve in the public selection.
+- [Engineering per-circuit results](recognition/engineering/results.csv) and [pilot per-circuit results](recognition/pilot/results.csv). The individual case directories contain captured IR, pin-level comparison and capture reports. Some auxiliary files are not published.
 - [TC-INT-04 compile outcomes](ghdl/tc-int-04/compile-results.txt), [structure checks](ghdl/tc-int-04/structure-check.txt) and [negative control](ghdl/tc-int-04/structure-check-negative-control.txt).
 - [P8B branch fixture outcomes](ghdl/p8b-branch-fixtures/results.md), [captured-IR harness output](ghdl/captured-ir/harness-verify.txt) and [reference negative control](ghdl/reference-c01-c40/negative-control/result.txt).
+
+- [Earlier recognition replay and capture attestation](recognition/engineering/replays/README.md): 36 cases resolved and 4 pending manual review before the mapping revision; the same photographs were subsequently resolved without retakes.
+- [Initial GHDL records](ghdl/initial-verification/) and [captured-IR negative control](ghdl/captured-ir/negative-control/).
 
 ## Circuit artifacts
 
@@ -37,6 +40,6 @@ Selected historical verification records for AruCoGate, collected 26–28 Novemb
 
 ## Publication notes
 
-The engineering recognition summary omits three fields containing internal approval correspondence and its chat attribution. Classification, thresholds, dataset hash, manager-confirmation status and measured results are retained. The release report replaces its private baseline commit identifier with a placeholder and clarifies the repository reference. Historical method reports omit private commit or branch identifiers and clarify references to the original project. The published measurements and conclusions are unchanged. This is a selected, partially migrated collection, not a complete mirror of every original record.
+The engineering recognition summary omits three fields containing internal approval correspondence and its chat attribution. Classification, thresholds, dataset hash, manager-confirmation status and measured results are retained. The release report replaces its private baseline commit identifier with a placeholder and clarifies the repository reference. Historical method and capture reports omit private commit or branch identifiers and clarify references to the original project. The previous recognition summary also omits the same three internal correspondence fields as the current summary. The published measurements and conclusions are unchanged. This is a selected, partially migrated collection, not a complete mirror of every original record.
 
 This public collection excludes raw device system logs, installed-app lists and private academic submissions. Some individual artifacts are still absent. See the device evidence index for screenshot coverage and the known missing image. The original evidence remains unchanged in the private project repository. Further evidence requires individual privacy screening before publication.

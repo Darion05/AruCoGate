@@ -30,6 +30,6 @@ The final faulty-board review on 27 November at 05:59:15 UTC shows the missing c
 
 - All 18 recorded runs retain both the Markdown and JSON outcome, including failures and observations.
 - 24 screenshots were visually screened and copied with their original status-bar redactions and matching Git blob hashes. The older debug build may show developer controls and the old application name. These are historical evidence, not screenshots of the final signed release.
-- The screenshot `20261127T053715Z-p8a03/unapproved_marker_screen.png` could not be retrieved as a complete binary through the current connection. The corresponding result report and other screenshot remain available. No substitute image was created.
+- The screenshot `20261127T053715Z-p8a03/unapproved_marker_screen.png` could not be retrieved as a complete binary through the current connection. The corresponding result report and other screenshot remain available. A visually reviewed chat-uploaded copy was available, but its Git blob hash differs from the original; it was not substituted. No replacement image was created.
 - Raw device logs and installed-app lists are excluded. No extra device-identifying information was added.
 - Camera permission check includes the OpenCV load-failure item left for manual inspection. TC-INT-07 C was not executed as an integrated device test.
