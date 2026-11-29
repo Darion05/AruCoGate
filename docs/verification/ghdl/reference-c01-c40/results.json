@@ -1,0 +1,411 @@
+{
+  "title": "Reference circuits C01-C40 through P8B and GHDL (no photographs)",
+  "negative_control": "detected: C01 with 'Z <= A and B;' -> 'Z <= A or B;'",
+  "notes": [
+    "GHDL: GHDL 4.1.0 (Ubuntu 4.1.0+dfsg-0ubuntu2.1) [Dunoon edition]",
+    "VHDL-2008. Simulation is exhaustive over every input combination.",
+    "The IR is built from each reference circuit using the IR specification's naming rules. The expected truth tables come from the reference nets. This checks the reference designs and P8B; it does not involve recognition."
+  ],
+  "rows": [
+    {
+      "label": "C01",
+      "ir": "work/C01/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C01/vhdl/ref_c01.vhd",
+      "simulation": "pass",
+      "vectors": 4,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C02",
+      "ir": "work/C02/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C02/vhdl/ref_c02.vhd",
+      "simulation": "pass",
+      "vectors": 4,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C03",
+      "ir": "work/C03/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C03/vhdl/ref_c03.vhd",
+      "simulation": "pass",
+      "vectors": 2,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C04",
+      "ir": "work/C04/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C04/vhdl/ref_c04.vhd",
+      "simulation": "pass",
+      "vectors": 2,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C05",
+      "ir": "work/C05/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C05/vhdl/ref_c05.vhd",
+      "simulation": "pass",
+      "vectors": 2,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C06",
+      "ir": "work/C06/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C06/vhdl/ref_c06.vhd",
+      "simulation": "pass",
+      "vectors": 4,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C07",
+      "ir": "work/C07/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C07/vhdl/ref_c07.vhd",
+      "simulation": "pass",
+      "vectors": 4,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C08",
+      "ir": "work/C08/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C08/vhdl/ref_c08.vhd",
+      "simulation": "pass",
+      "vectors": 8,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C09",
+      "ir": "work/C09/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C09/vhdl/ref_c09.vhd",
+      "simulation": "pass",
+      "vectors": 4,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C10",
+      "ir": "work/C10/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C10/vhdl/ref_c10.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C11",
+      "ir": "work/C11/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C11/vhdl/ref_c11.vhd",
+      "simulation": "pass",
+      "vectors": 8,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C12",
+      "ir": "work/C12/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C12/vhdl/ref_c12.vhd",
+      "simulation": "pass",
+      "vectors": 4,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C13",
+      "ir": "work/C13/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C13/vhdl/ref_c13.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C14",
+      "ir": "work/C14/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C14/vhdl/ref_c14.vhd",
+      "simulation": "pass",
+      "vectors": 8,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C15",
+      "ir": "work/C15/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C15/vhdl/ref_c15.vhd",
+      "simulation": "pass",
+      "vectors": 8,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C16",
+      "ir": "work/C16/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C16/vhdl/ref_c16.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C17",
+      "ir": "work/C17/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C17/vhdl/ref_c17.vhd",
+      "simulation": "pass",
+      "vectors": 4,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C18",
+      "ir": "work/C18/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C18/vhdl/ref_c18.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C19",
+      "ir": "work/C19/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C19/vhdl/ref_c19.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C20",
+      "ir": "work/C20/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C20/vhdl/ref_c20.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C21",
+      "ir": "work/C21/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C21/vhdl/ref_c21.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C22",
+      "ir": "work/C22/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C22/vhdl/ref_c22.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C23",
+      "ir": "work/C23/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C23/vhdl/ref_c23.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C24",
+      "ir": "work/C24/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C24/vhdl/ref_c24.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C25",
+      "ir": "work/C25/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C25/vhdl/ref_c25.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C26",
+      "ir": "work/C26/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C26/vhdl/ref_c26.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C27",
+      "ir": "work/C27/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C27/vhdl/ref_c27.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C28",
+      "ir": "work/C28/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C28/vhdl/ref_c28.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C29",
+      "ir": "work/C29/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C29/vhdl/ref_c29.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C30",
+      "ir": "work/C30/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C30/vhdl/ref_c30.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C31",
+      "ir": "work/C31/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C31/vhdl/ref_c31.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C32",
+      "ir": "work/C32/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C32/vhdl/ref_c32.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C33",
+      "ir": "work/C33/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C33/vhdl/ref_c33.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C34",
+      "ir": "work/C34/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C34/vhdl/ref_c34.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C35",
+      "ir": "work/C35/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C35/vhdl/ref_c35.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C36",
+      "ir": "work/C36/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C36/vhdl/ref_c36.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C37",
+      "ir": "work/C37/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C37/vhdl/ref_c37.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C38",
+      "ir": "work/C38/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C38/vhdl/ref_c38.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C39",
+      "ir": "work/C39/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C39/vhdl/ref_c39.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    },
+    {
+      "label": "C40",
+      "ir": "work/C40/ir.json",
+      "structure": "pass",
+      "p8b": "generated",
+      "vhdl": "work/C40/vhdl/ref_c40.vhd",
+      "simulation": "pass",
+      "vectors": 16,
+      "ghdl_analysis_elaboration": "pass"
+    }
+  ]
+}
