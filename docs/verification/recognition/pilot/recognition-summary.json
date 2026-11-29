@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "denominator": 8,
+  "first_recorded": 8,
+  "first_resolved": 8,
+  "first_correct": 8,
+  "cumulative_correct": 8,
+  "first_attempt_pct": 100.0,
+  "cumulative_two_attempt_pct": 100.0,
+  "pending": {},
+  "pilot_design": {
+    "reused_printed_arrangements": [
+      "C01",
+      "C08",
+      "C12",
+      "C16",
+      "C24",
+      "C27",
+      "C32",
+      "C36"
+    ],
+    "source_reference_sha256": "5768a58beadb4a48b05201f3da486e7bbd5e8da2f16c9219da1696d646d617c1",
+    "capture_requirement": "Fresh photographs in a separate pilot session.",
+    "limitation": "The eight printed arrangements also appear in the formal set. Fresh captures provide new observations with the same designs, so the pilot is not an independent arrangement sample. Each arrangement contributes 12.5 percentage points to a pilot rate."
+  }
+}
