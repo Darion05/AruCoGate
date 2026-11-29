@@ -1,0 +1,26 @@
+{
+  "irVersion": 1,
+  "entityName": "fanout_test",
+  "ports": [
+    {"name": "in_a", "direction": "IN", "width": 1},
+    {"name": "in_b", "direction": "IN", "width": 1},
+    {"name": "out_z", "direction": "OUT", "width": 1}
+  ],
+  "nodes": [
+    {"id": "and_1", "type": "AND"},
+    {"id": "or_1", "type": "OR"},
+    {"id": "nor_1", "type": "NOR"},
+    {"id": "and_2", "type": "AND"}
+  ],
+  "edges": [
+    {"id": "e1", "sourceNodeId": "PORT:in_a", "sourcePort": "out", "targetNodeId": "and_1", "targetPort": "A", "signalName": "in_a"},
+    {"id": "e2", "sourceNodeId": "PORT:in_b", "sourcePort": "out", "targetNodeId": "and_1", "targetPort": "B", "signalName": "in_b"},
+    {"id": "e3", "sourceNodeId": "and_1", "sourcePort": "Z", "targetNodeId": "or_1", "targetPort": "A", "signalName": "sig_and1"},
+    {"id": "e4", "sourceNodeId": "and_1", "sourcePort": "Z", "targetNodeId": "or_1", "targetPort": "B", "signalName": "sig_and1"},
+    {"id": "e5", "sourceNodeId": "and_1", "sourcePort": "Z", "targetNodeId": "nor_1", "targetPort": "A", "signalName": "sig_and1"},
+    {"id": "e6", "sourceNodeId": "and_1", "sourcePort": "Z", "targetNodeId": "nor_1", "targetPort": "B", "signalName": "sig_and1"},
+    {"id": "e7", "sourceNodeId": "or_1", "sourcePort": "Z", "targetNodeId": "and_2", "targetPort": "A", "signalName": "sig_or"},
+    {"id": "e8", "sourceNodeId": "nor_1", "sourcePort": "Z", "targetNodeId": "and_2", "targetPort": "B", "signalName": "sig_nor"},
+    {"id": "e9", "sourceNodeId": "and_2", "sourcePort": "Z", "targetNodeId": "PORT:out_z", "targetPort": "in", "signalName": "out_z"}
+  ]
+}

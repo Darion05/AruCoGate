@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Android 12+ (API 31+). SRS: all data stays on the device, with no cloud/remote sync
+   (Interfaces with Services; Security - Local Isolation; Design Constraints - Zero Cloud).
+   Nothing is backed up to the cloud or copied during a device-to-device transfer.
+   The app's persisted data are the approved circuit's IR JSON (filesDir/ir) and the VHDL generated
+   from it (filesDir/vhdl), both internal app-private storage (SRS P8J-SEC-01); every domain is excluded below.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="external" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="external" path="." />
+    </device-transfer>
+</data-extraction-rules>

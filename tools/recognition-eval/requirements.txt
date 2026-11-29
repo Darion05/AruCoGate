@@ -1,0 +1,3 @@
+# Python deps for generate_synthetic.py. cv2.aruco.generateImageMarker needs OpenCV >= 4.7.
+opencv-python-headless>=4.7
+numpy

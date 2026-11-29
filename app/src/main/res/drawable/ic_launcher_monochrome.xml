@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Themed-icon layer (Android 13+): the same gate and marker in one colour. -->
+    <group
+        android:pivotX="0"
+        android:pivotY="0"
+        android:scaleX="0.37"
+        android:scaleY="0.37"
+        android:translateX="13.3"
+        android:translateY="12.56">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M24,91H58M24,133H58M162,112H196M58,53H103A59,59 0 0,1 103,171H58Z"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="7" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M76,85H130V139H76Z"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="6" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M87,96h8v8h-8zM103,96h8v8h-8zM95,104h8v8h-8zM103,104h8v8h-8zM87,112h8v8h-8zM95,120h8v8h-8zM111,120h8v8h-8zM111,104h8v8h-8z" />
+    </group>
+</vector>

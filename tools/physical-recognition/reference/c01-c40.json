@@ -1,0 +1,8928 @@
+{
+  "schema_version": 1,
+  "source": {
+    "filename": "P8A-FR-02_layout_sheets_C01-C40_v3.pdf",
+    "sha256": "5b46aae35a394d81495d787a61f2f12083e77f726db00d00051286f56d6d3d00",
+    "page_size_px_at_2_5x": [
+      1980,
+      1530
+    ]
+  },
+  "cases": {
+    "C01": {
+      "page": 1,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            964,
+            789
+          ],
+          "side": 169
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            561,
+            737
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            561,
+            839
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1367,
+            788
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1109,
+            784,
+            1373,
+            794
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            556,
+            733,
+            821,
+            743
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            556,
+            835,
+            821,
+            845
+          ]
+        }
+      ],
+      "characteristics": [],
+      "concerns": []
+    },
+    "C02": {
+      "page": 2,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            964,
+            789
+          ],
+          "side": 169
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            561,
+            737
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            561,
+            839
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1367,
+            788
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1109,
+            784,
+            1373,
+            794
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            556,
+            733,
+            821,
+            743
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            556,
+            835,
+            821,
+            845
+          ]
+        }
+      ],
+      "characteristics": [],
+      "concerns": []
+    },
+    "C03": {
+      "page": 3,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            964,
+            789
+          ],
+          "side": 169
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            561,
+            788
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1367,
+            788
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1109,
+            784,
+            1373,
+            794
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            556,
+            784,
+            821,
+            794
+          ]
+        }
+      ],
+      "characteristics": [],
+      "concerns": []
+    },
+    "C04": {
+      "page": 4,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            964,
+            789
+          ],
+          "side": 169
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": null,
+          "implicit": true,
+          "anchor": [
+            551,
+            789
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1367,
+            788
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1109,
+            784,
+            1373,
+            794
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A",
+            "G1.B"
+          ],
+          "ink_bounds": [
+            551,
+            733,
+            821,
+            845
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "implicit input"
+      ],
+      "concerns": [
+        {
+          "code": "no_drawn_input_terminal",
+          "detail": "G1.A and G1.B are joined by a U-shaped trace with no free end. The requester confirmed one implicit external input at this tie.",
+          "blocking": false
+        }
+      ]
+    },
+    "C05": {
+      "page": 5,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            964,
+            789
+          ],
+          "side": 169
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": null,
+          "implicit": true,
+          "anchor": [
+            551,
+            789
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1367,
+            788
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1109,
+            784,
+            1373,
+            794
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A",
+            "G1.B"
+          ],
+          "ink_bounds": [
+            551,
+            733,
+            821,
+            845
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "implicit input"
+      ],
+      "concerns": [
+        {
+          "code": "no_drawn_input_terminal",
+          "detail": "G1.A and G1.B are joined by a U-shaped trace with no free end. The requester confirmed one implicit external input at this tie.",
+          "blocking": false
+        }
+      ]
+    },
+    "C06": {
+      "page": 6,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            633,
+            789
+          ],
+          "side": 170
+        },
+        {
+          "id": "G2",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1296,
+            789
+          ],
+          "side": 170
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            229,
+            738
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            229,
+            840
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1699,
+            788
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            778,
+            784,
+            1152,
+            845
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1441,
+            784,
+            1705,
+            794
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            224,
+            733,
+            489,
+            743
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            224,
+            835,
+            489,
+            845
+          ]
+        }
+      ],
+      "characteristics": [
+        "redundant wire loop"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G1.Z within the same electrical net.",
+          "blocking": false
+        }
+      ]
+    },
+    "C07": {
+      "page": 7,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            633,
+            789
+          ],
+          "side": 170
+        },
+        {
+          "id": "G2",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1296,
+            789
+          ],
+          "side": 170
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            229,
+            738
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            229,
+            840
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1699,
+            788
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            778,
+            784,
+            1152,
+            845
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1441,
+            784,
+            1705,
+            794
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            224,
+            733,
+            489,
+            743
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            224,
+            835,
+            489,
+            845
+          ]
+        }
+      ],
+      "characteristics": [
+        "redundant wire loop"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G1.Z within the same electrical net.",
+          "blocking": false
+        }
+      ]
+    },
+    "C08": {
+      "page": 8,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            603,
+            795
+          ],
+          "side": 129
+        },
+        {
+          "id": "G2",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            1338,
+            795
+          ],
+          "side": 129
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            298,
+            756
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            298,
+            833
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            298,
+            1104
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1642,
+            601
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1642,
+            794
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A",
+            "O1.in"
+          ],
+          "ink_bounds": [
+            713,
+            598,
+            1648,
+            799
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1447,
+            791,
+            1648,
+            799
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            294,
+            753,
+            494,
+            761
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            294,
+            830,
+            494,
+            838
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            294,
+            830,
+            1229,
+            1109
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "output tap"
+      ],
+      "concerns": []
+    },
+    "C09": {
+      "page": 9,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            633,
+            789
+          ],
+          "side": 170
+        },
+        {
+          "id": "G2",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1296,
+            789
+          ],
+          "side": 170
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            229,
+            738
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            229,
+            840
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1699,
+            788
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A",
+            "G2.B"
+          ],
+          "ink_bounds": [
+            778,
+            733,
+            1152,
+            845
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1441,
+            784,
+            1705,
+            794
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            224,
+            733,
+            489,
+            743
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            224,
+            835,
+            489,
+            845
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "redundant wire loop"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G1.Z within the same electrical net.",
+          "blocking": false
+        }
+      ]
+    },
+    "C10": {
+      "page": 10,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            815,
+            477
+          ],
+          "side": 84
+        },
+        {
+          "id": "G2",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1140,
+            1127
+          ],
+          "side": 83
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            617,
+            451
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            617,
+            502
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            617,
+            1102
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            617,
+            1177
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1337,
+            477
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1338,
+            1127
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            886,
+            475,
+            1341,
+            480
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1211,
+            1125,
+            1341,
+            1130
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            615,
+            449,
+            745,
+            455
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            615,
+            500,
+            745,
+            505
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            615,
+            1100,
+            1070,
+            1105
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            615,
+            1150,
+            1070,
+            1180
+          ]
+        }
+      ],
+      "characteristics": [
+        "two disconnected subcircuits"
+      ],
+      "concerns": []
+    },
+    "C11": {
+      "page": 11,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            351,
+            798
+          ],
+          "side": 109
+        },
+        {
+          "id": "G2",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            973,
+            798
+          ],
+          "side": 109
+        },
+        {
+          "id": "G3",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1596,
+            798
+          ],
+          "side": 110
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            92,
+            765
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            93,
+            831
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            93,
+            1060
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1853,
+            798
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            444,
+            763,
+            881,
+            802
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            1066,
+            795,
+            1504,
+            802
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1688,
+            795,
+            1858,
+            802
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            89,
+            763,
+            259,
+            769
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            89,
+            828,
+            259,
+            835
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            89,
+            828,
+            881,
+            1064
+          ]
+        }
+      ],
+      "characteristics": [],
+      "concerns": []
+    },
+    "C12": {
+      "page": 12,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            652,
+            802
+          ],
+          "side": 83
+        },
+        {
+          "id": "G2",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            977,
+            477
+          ],
+          "side": 83
+        },
+        {
+          "id": "G3",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1303,
+            1127
+          ],
+          "side": 84
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            454,
+            776
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            455,
+            827
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1500,
+            477
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1501,
+            1127
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            723,
+            475,
+            1232,
+            1130
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1048,
+            475,
+            1504,
+            480
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1373,
+            1125,
+            1504,
+            1130
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            452,
+            775,
+            582,
+            780
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            452,
+            825,
+            582,
+            830
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out"
+      ],
+      "concerns": []
+    },
+    "C13": {
+      "page": 13,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            652,
+            477
+          ],
+          "side": 83
+        },
+        {
+          "id": "G2",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            977,
+            1127
+          ],
+          "side": 83
+        },
+        {
+          "id": "G3",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            1303,
+            802
+          ],
+          "side": 84
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            455,
+            451
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            455,
+            502
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            455,
+            1102
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            455,
+            1177
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1500,
+            802
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            723,
+            475,
+            1232,
+            780
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            1048,
+            825,
+            1232,
+            1130
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1373,
+            800,
+            1504,
+            805
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            452,
+            449,
+            582,
+            455
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            452,
+            500,
+            582,
+            505
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            452,
+            1100,
+            907,
+            1105
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            452,
+            1150,
+            907,
+            1180
+          ]
+        }
+      ],
+      "characteristics": [],
+      "concerns": []
+    },
+    "C14": {
+      "page": 14,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            351,
+            798
+          ],
+          "side": 109
+        },
+        {
+          "id": "G2",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            973,
+            798
+          ],
+          "side": 109
+        },
+        {
+          "id": "G3",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1596,
+            798
+          ],
+          "side": 110
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            92,
+            765
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            93,
+            831
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            93,
+            1060
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1853,
+            634
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1853,
+            798
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            444,
+            763,
+            881,
+            802
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A",
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1066,
+            631,
+            1858,
+            802
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1688,
+            795,
+            1858,
+            802
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            89,
+            763,
+            259,
+            769
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            89,
+            828,
+            259,
+            835
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            89,
+            828,
+            881,
+            1064
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "output tap"
+      ],
+      "concerns": []
+    },
+    "C15": {
+      "page": 15,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            351,
+            798
+          ],
+          "side": 109
+        },
+        {
+          "id": "G2",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            973,
+            798
+          ],
+          "side": 109
+        },
+        {
+          "id": "G3",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1596,
+            798
+          ],
+          "side": 110
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            93,
+            798
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            92,
+            961
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            93,
+            1060
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1853,
+            798
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            444,
+            763,
+            881,
+            802
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            1066,
+            763,
+            1504,
+            802
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1688,
+            795,
+            1858,
+            802
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            89,
+            795,
+            259,
+            802
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            89,
+            828,
+            881,
+            965
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            89,
+            828,
+            1504,
+            1064
+          ]
+        }
+      ],
+      "characteristics": [],
+      "concerns": []
+    },
+    "C16": {
+      "page": 16,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            490,
+            477
+          ],
+          "side": 84
+        },
+        {
+          "id": "G2",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            815,
+            1127
+          ],
+          "side": 84
+        },
+        {
+          "id": "G3",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            1140,
+            802
+          ],
+          "side": 83
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1465,
+            802
+          ],
+          "side": 83
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            292,
+            451
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            292,
+            502
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            292,
+            1076
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            292,
+            1151
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1662,
+            802
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            560,
+            475,
+            1070,
+            780
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            886,
+            825,
+            1070,
+            1130
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            1211,
+            800,
+            1395,
+            830
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1536,
+            800,
+            1666,
+            805
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            290,
+            449,
+            419,
+            455
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            290,
+            500,
+            419,
+            505
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            290,
+            1075,
+            745,
+            1105
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            290,
+            1150,
+            745,
+            1155
+          ]
+        }
+      ],
+      "characteristics": [
+        "redundant wire loop"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G3.Z within the same electrical net.",
+          "blocking": false
+        }
+      ]
+    },
+    "C17": {
+      "page": 17,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            490,
+            802
+          ],
+          "side": 84
+        },
+        {
+          "id": "G2",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            815,
+            477
+          ],
+          "side": 84
+        },
+        {
+          "id": "G3",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1140,
+            1127
+          ],
+          "side": 83
+        },
+        {
+          "id": "G4",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            1465,
+            802
+          ],
+          "side": 83
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            292,
+            776
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            292,
+            827
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1662,
+            802
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            560,
+            475,
+            1070,
+            1130
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            886,
+            475,
+            1395,
+            780
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            1211,
+            825,
+            1395,
+            1130
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1536,
+            800,
+            1666,
+            805
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            290,
+            775,
+            419,
+            780
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            290,
+            825,
+            419,
+            830
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out"
+      ],
+      "concerns": []
+    },
+    "C18": {
+      "page": 18,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            278,
+            802
+          ],
+          "side": 82
+        },
+        {
+          "id": "G2",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            744,
+            802
+          ],
+          "side": 81
+        },
+        {
+          "id": "G3",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1211,
+            802
+          ],
+          "side": 82
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1677,
+            802
+          ],
+          "side": 81
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            83,
+            777
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            83,
+            826
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            83,
+            998
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            83,
+            1072
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1871,
+            680
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1871,
+            802
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            347,
+            775,
+            676,
+            805
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            814,
+            775,
+            1142,
+            805
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A",
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1280,
+            678,
+            1875,
+            805
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1747,
+            800,
+            1875,
+            805
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            81,
+            775,
+            209,
+            781
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            81,
+            824,
+            209,
+            830
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            81,
+            824,
+            676,
+            1001
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            81,
+            824,
+            1142,
+            1075
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "output tap"
+      ],
+      "concerns": []
+    },
+    "C19": {
+      "page": 19,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            278,
+            802
+          ],
+          "side": 82
+        },
+        {
+          "id": "G2",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            744,
+            802
+          ],
+          "side": 81
+        },
+        {
+          "id": "G3",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            1211,
+            802
+          ],
+          "side": 82
+        },
+        {
+          "id": "G4",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1677,
+            802
+          ],
+          "side": 81
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": null,
+          "implicit": true,
+          "anchor": [
+            79,
+            802
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            83,
+            925
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            83,
+            998
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            83,
+            1072
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1871,
+            802
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            347,
+            775,
+            676,
+            805
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            814,
+            775,
+            1142,
+            805
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            1280,
+            775,
+            1609,
+            805
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1747,
+            800,
+            1875,
+            805
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A",
+            "G1.B"
+          ],
+          "ink_bounds": [
+            79,
+            775,
+            209,
+            830
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            81,
+            824,
+            676,
+            928
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            81,
+            824,
+            1142,
+            1001
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            81,
+            824,
+            1609,
+            1075
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "implicit input"
+      ],
+      "concerns": [
+        {
+          "code": "no_drawn_input_terminal",
+          "detail": "G1.A and G1.B are joined by a U-shaped trace with no free end. The requester confirmed one implicit external input at this tie.",
+          "blocking": false
+        }
+      ]
+    },
+    "C20": {
+      "page": 20,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            421,
+            491
+          ],
+          "side": 66
+        },
+        {
+          "id": "G2",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            794,
+            491
+          ],
+          "side": 66
+        },
+        {
+          "id": "G3",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1166,
+            1119
+          ],
+          "side": 65
+        },
+        {
+          "id": "G4",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            1540,
+            1119
+          ],
+          "side": 66
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            266,
+            490
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            266,
+            647
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            266,
+            1118
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            266,
+            1275
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1694,
+            490
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1694,
+            1118
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            476,
+            469,
+            739,
+            493
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            850,
+            489,
+            1697,
+            493
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            1222,
+            1097,
+            1484,
+            1121
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1595,
+            1117,
+            1697,
+            1121
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            264,
+            489,
+            366,
+            493
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            264,
+            509,
+            739,
+            650
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            264,
+            1117,
+            1112,
+            1121
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            264,
+            1136,
+            1484,
+            1278
+          ]
+        }
+      ],
+      "characteristics": [
+        "two disconnected subcircuits"
+      ],
+      "concerns": []
+    },
+    "C21": {
+      "page": 21,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            327,
+            477
+          ],
+          "side": 83
+        },
+        {
+          "id": "G2",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            652,
+            1127
+          ],
+          "side": 83
+        },
+        {
+          "id": "G3",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            977,
+            802
+          ],
+          "side": 83
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1303,
+            802
+          ],
+          "side": 84
+        },
+        {
+          "id": "G5",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1628,
+            802
+          ],
+          "side": 84
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            130,
+            451
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            130,
+            502
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            130,
+            1102
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            130,
+            1177
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1824,
+            802
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            398,
+            475,
+            907,
+            780
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            723,
+            825,
+            907,
+            1130
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            1048,
+            800,
+            1232,
+            830
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            1373,
+            800,
+            1558,
+            830
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1699,
+            800,
+            1828,
+            805
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            127,
+            449,
+            257,
+            455
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            127,
+            500,
+            257,
+            505
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            127,
+            1100,
+            582,
+            1105
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            127,
+            1150,
+            582,
+            1180
+          ]
+        }
+      ],
+      "characteristics": [
+        "redundant wire loop"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G3.Z, G4.Z within the same electrical net.",
+          "blocking": false
+        }
+      ]
+    },
+    "C22": {
+      "page": 22,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            235,
+            805
+          ],
+          "side": 66
+        },
+        {
+          "id": "G2",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            607,
+            491
+          ],
+          "side": 65
+        },
+        {
+          "id": "G3",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            980,
+            1119
+          ],
+          "side": 65
+        },
+        {
+          "id": "G4",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            1353,
+            805
+          ],
+          "side": 65
+        },
+        {
+          "id": "G5",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1726,
+            805
+          ],
+          "side": 65
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            79,
+            451
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            79,
+            785
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            79,
+            824
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            79,
+            1158
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1880,
+            804
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.B",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            290,
+            509,
+            925,
+            1102
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            663,
+            489,
+            1298,
+            788
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            1036,
+            823,
+            1298,
+            1121
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            1409,
+            803,
+            1671,
+            807
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1781,
+            803,
+            1883,
+            807
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            77,
+            450,
+            553,
+            473
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            77,
+            784,
+            179,
+            788
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            77,
+            823,
+            179,
+            827
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            77,
+            1136,
+            925,
+            1160
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out"
+      ],
+      "concerns": []
+    },
+    "C23": {
+      "page": 23,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            233,
+            805
+          ],
+          "side": 65
+        },
+        {
+          "id": "G2",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            607,
+            805
+          ],
+          "side": 66
+        },
+        {
+          "id": "G3",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            980,
+            805
+          ],
+          "side": 65
+        },
+        {
+          "id": "G4",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            1354,
+            805
+          ],
+          "side": 66
+        },
+        {
+          "id": "G5",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1727,
+            805
+          ],
+          "side": 66
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            78,
+            785
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            78,
+            824
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            78,
+            902
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            78,
+            961
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1882,
+            647
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1882,
+            804
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            289,
+            784,
+            552,
+            807
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A",
+            "O1.in"
+          ],
+          "ink_bounds": [
+            662,
+            646,
+            1885,
+            807
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            1036,
+            784,
+            1298,
+            807
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            1409,
+            803,
+            1672,
+            807
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1783,
+            803,
+            1885,
+            807
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            76,
+            784,
+            178,
+            788
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            76,
+            823,
+            178,
+            827
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            76,
+            823,
+            552,
+            905
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            76,
+            823,
+            1298,
+            964
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "output tap"
+      ],
+      "concerns": []
+    },
+    "C24": {
+      "page": 24,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            233,
+            805
+          ],
+          "side": 65
+        },
+        {
+          "id": "G2",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            607,
+            805
+          ],
+          "side": 66
+        },
+        {
+          "id": "G3",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            980,
+            805
+          ],
+          "side": 65
+        },
+        {
+          "id": "G4",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            1354,
+            805
+          ],
+          "side": 66
+        },
+        {
+          "id": "G5",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            1727,
+            805
+          ],
+          "side": 66
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": null,
+          "implicit": true,
+          "anchor": [
+            74,
+            805
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            78,
+            902
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            78,
+            961
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            79,
+            1021
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1882,
+            804
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            289,
+            784,
+            552,
+            807
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            662,
+            784,
+            925,
+            807
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            1036,
+            784,
+            1298,
+            807
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A",
+            "G5.B"
+          ],
+          "ink_bounds": [
+            1409,
+            784,
+            1672,
+            827
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1783,
+            803,
+            1885,
+            807
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A",
+            "G1.B"
+          ],
+          "ink_bounds": [
+            74,
+            784,
+            178,
+            827
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            76,
+            823,
+            552,
+            905
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            76,
+            823,
+            925,
+            964
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            76,
+            823,
+            1298,
+            1024
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "implicit input"
+      ],
+      "concerns": [
+        {
+          "code": "no_drawn_input_terminal",
+          "detail": "G1.A and G1.B are joined by a U-shaped trace with no free end. The requester confirmed one implicit external input at this tie.",
+          "blocking": false
+        }
+      ]
+    },
+    "C25": {
+      "page": 25,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            235,
+            805
+          ],
+          "side": 66
+        },
+        {
+          "id": "G2",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            607,
+            491
+          ],
+          "side": 65
+        },
+        {
+          "id": "G3",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            980,
+            1119
+          ],
+          "side": 65
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1353,
+            491
+          ],
+          "side": 65
+        },
+        {
+          "id": "G5",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1726,
+            1119
+          ],
+          "side": 65
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            79,
+            451
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            79,
+            804
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            79,
+            1158
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            79,
+            1275
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1880,
+            490
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1880,
+            1118
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.B",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            290,
+            509,
+            925,
+            1102
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            663,
+            489,
+            1298,
+            493
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            1036,
+            1097,
+            1671,
+            1121
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1409,
+            489,
+            1883,
+            493
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1781,
+            1117,
+            1883,
+            1121
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            77,
+            450,
+            553,
+            473
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            77,
+            803,
+            179,
+            807
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            77,
+            1136,
+            925,
+            1160
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G5.B"
+          ],
+          "ink_bounds": [
+            77,
+            1136,
+            1671,
+            1278
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out"
+      ],
+      "concerns": []
+    },
+    "C26": {
+      "page": 26,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            257,
+            515
+          ],
+          "side": 74
+        },
+        {
+          "id": "G2",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            546,
+            1093
+          ],
+          "side": 74
+        },
+        {
+          "id": "G3",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            835,
+            804
+          ],
+          "side": 74
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1123,
+            804
+          ],
+          "side": 73
+        },
+        {
+          "id": "G5",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            1413,
+            804
+          ],
+          "side": 74
+        },
+        {
+          "id": "G6",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1701,
+            804
+          ],
+          "side": 74
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            81,
+            492
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            81,
+            536
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            82,
+            1048
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            81,
+            1114
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1876,
+            803
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            320,
+            513,
+            772,
+            784
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            608,
+            824,
+            772,
+            1095
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            898,
+            802,
+            1061,
+            828
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A",
+            "G5.B"
+          ],
+          "ink_bounds": [
+            1186,
+            779,
+            1350,
+            828
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.A"
+          ],
+          "ink_bounds": [
+            1475,
+            802,
+            1639,
+            828
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1764,
+            802,
+            1879,
+            806
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            79,
+            491,
+            194,
+            495
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            79,
+            535,
+            194,
+            539
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            79,
+            1046,
+            483,
+            1073
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            79,
+            1113,
+            483,
+            1117
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "redundant wire loop",
+        "same-net cross"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G3.Z, G4.Z, G5.Z within the same electrical net.",
+          "blocking": false
+        },
+        {
+          "code": "same_net_crossing",
+          "detail": "A solid four-way junction on G4.Z joins a single net under the SRS touching/crossing convention.",
+          "blocking": false
+        }
+      ]
+    },
+    "C27": {
+      "page": 27,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            257,
+            804
+          ],
+          "side": 74
+        },
+        {
+          "id": "G2",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            546,
+            515
+          ],
+          "side": 74
+        },
+        {
+          "id": "G3",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            835,
+            1093
+          ],
+          "side": 74
+        },
+        {
+          "id": "G4",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1123,
+            804
+          ],
+          "side": 73
+        },
+        {
+          "id": "G5",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1413,
+            804
+          ],
+          "side": 74
+        },
+        {
+          "id": "G6",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1701,
+            804
+          ],
+          "side": 74
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            81,
+            492
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            82,
+            781
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            81,
+            825
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            81,
+            1114
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1876,
+            803
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.B",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            320,
+            535,
+            772,
+            1073
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            608,
+            513,
+            1061,
+            784
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            898,
+            824,
+            1061,
+            1095
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            1186,
+            802,
+            1350,
+            828
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.A"
+          ],
+          "ink_bounds": [
+            1475,
+            802,
+            1639,
+            828
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1764,
+            802,
+            1879,
+            806
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            79,
+            491,
+            483,
+            495
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            79,
+            779,
+            194,
+            784
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            79,
+            824,
+            194,
+            828
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            79,
+            1113,
+            772,
+            1117
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "redundant wire loop"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G4.Z, G5.Z within the same electrical net.",
+          "blocking": false
+        }
+      ]
+    },
+    "C28": {
+      "page": 28,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            204,
+            806
+          ],
+          "side": 55
+        },
+        {
+          "id": "G2",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            515,
+            806
+          ],
+          "side": 55
+        },
+        {
+          "id": "G3",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            826,
+            806
+          ],
+          "side": 55
+        },
+        {
+          "id": "G4",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            1138,
+            806
+          ],
+          "side": 54
+        },
+        {
+          "id": "G5",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1448,
+            806
+          ],
+          "side": 55
+        },
+        {
+          "id": "G6",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            1760,
+            806
+          ],
+          "side": 54
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            74,
+            790
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            75,
+            822
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            74,
+            888
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            74,
+            937
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1888,
+            675
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1888,
+            806
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            250,
+            789,
+            469,
+            808
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            562,
+            805,
+            781,
+            808
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A",
+            "O1.in"
+          ],
+          "ink_bounds": [
+            872,
+            674,
+            1891,
+            808
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            1184,
+            805,
+            1403,
+            808
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.A",
+            "G6.B"
+          ],
+          "ink_bounds": [
+            1495,
+            789,
+            1714,
+            824
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1806,
+            805,
+            1891,
+            808
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            73,
+            789,
+            158,
+            792
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            73,
+            821,
+            158,
+            824
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            73,
+            821,
+            469,
+            890
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            73,
+            821,
+            1091,
+            939
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "output tap"
+      ],
+      "concerns": []
+    },
+    "C29": {
+      "page": 29,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            257,
+            515
+          ],
+          "side": 74
+        },
+        {
+          "id": "G2",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            546,
+            1093
+          ],
+          "side": 74
+        },
+        {
+          "id": "G3",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            835,
+            515
+          ],
+          "side": 74
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1123,
+            1093
+          ],
+          "side": 73
+        },
+        {
+          "id": "G5",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1413,
+            515
+          ],
+          "side": 74
+        },
+        {
+          "id": "G6",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1701,
+            1093
+          ],
+          "side": 74
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            81,
+            492
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            81,
+            536
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            82,
+            1048
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            81,
+            1114
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1876,
+            514
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1876,
+            1092
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            320,
+            513,
+            772,
+            517
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            608,
+            1091,
+            1061,
+            1095
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G5.A",
+            "G5.B"
+          ],
+          "ink_bounds": [
+            898,
+            491,
+            1350,
+            539
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G6.A",
+            "G6.B"
+          ],
+          "ink_bounds": [
+            1186,
+            1069,
+            1639,
+            1117
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1475,
+            513,
+            1879,
+            517
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1764,
+            1091,
+            1879,
+            1095
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            79,
+            491,
+            194,
+            495
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            79,
+            535,
+            194,
+            539
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            79,
+            1046,
+            483,
+            1073
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            79,
+            1113,
+            483,
+            1117
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "two disconnected subcircuits"
+      ],
+      "concerns": []
+    },
+    "C30": {
+      "page": 30,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            204,
+            806
+          ],
+          "side": 55
+        },
+        {
+          "id": "G2",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            515,
+            544
+          ],
+          "side": 55
+        },
+        {
+          "id": "G3",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            826,
+            1069
+          ],
+          "side": 55
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1138,
+            544
+          ],
+          "side": 54
+        },
+        {
+          "id": "G5",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            1448,
+            1069
+          ],
+          "side": 55
+        },
+        {
+          "id": "G6",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1760,
+            806
+          ],
+          "side": 54
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            75,
+            512
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            74,
+            806
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            74,
+            1101
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            74,
+            1199
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1888,
+            806
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.B",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            250,
+            560,
+            781,
+            1054
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            562,
+            543,
+            1091,
+            546
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            872,
+            1051,
+            1403,
+            1070
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G6.A"
+          ],
+          "ink_bounds": [
+            1184,
+            543,
+            1714,
+            792
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.B"
+          ],
+          "ink_bounds": [
+            1495,
+            821,
+            1714,
+            1070
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1806,
+            805,
+            1891,
+            808
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            73,
+            511,
+            469,
+            530
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            73,
+            805,
+            158,
+            808
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            73,
+            1084,
+            781,
+            1103
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G5.B"
+          ],
+          "ink_bounds": [
+            73,
+            1084,
+            1403,
+            1201
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out"
+      ],
+      "concerns": []
+    },
+    "C31": {
+      "page": 31,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            230,
+            555
+          ],
+          "side": 64
+        },
+        {
+          "id": "G2",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            480,
+            1056
+          ],
+          "side": 64
+        },
+        {
+          "id": "G3",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            730,
+            805
+          ],
+          "side": 65
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            981,
+            805
+          ],
+          "side": 64
+        },
+        {
+          "id": "G5",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1231,
+            805
+          ],
+          "side": 64
+        },
+        {
+          "id": "G6",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1481,
+            805
+          ],
+          "side": 64
+        },
+        {
+          "id": "G7",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1731,
+            805
+          ],
+          "side": 64
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            78,
+            535
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            78,
+            574
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            77,
+            1016
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            77,
+            1074
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1882,
+            805
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            284,
+            553,
+            676,
+            788
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            535,
+            823,
+            676,
+            1057
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            785,
+            803,
+            926,
+            827
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A",
+            "G5.B"
+          ],
+          "ink_bounds": [
+            1035,
+            784,
+            1177,
+            827
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.A",
+            "G6.B"
+          ],
+          "ink_bounds": [
+            1285,
+            784,
+            1427,
+            827
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "G7.A"
+          ],
+          "ink_bounds": [
+            1535,
+            803,
+            1677,
+            827
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "G7.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1786,
+            803,
+            1885,
+            808
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            76,
+            534,
+            176,
+            538
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            76,
+            572,
+            176,
+            577
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            76,
+            1015,
+            426,
+            1039
+          ]
+        },
+        {
+          "id": "N11",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            76,
+            1073,
+            426,
+            1077
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "redundant wire loop",
+        "same-net cross"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G3.Z, G4.Z, G5.Z, G6.Z within the same electrical net.",
+          "blocking": false
+        },
+        {
+          "code": "same_net_crossing",
+          "detail": "A solid four-way junction on G4.Z, G5.Z joins a single net under the SRS touching/crossing convention.",
+          "blocking": false
+        }
+      ]
+    },
+    "C32": {
+      "page": 32,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            230,
+            805
+          ],
+          "side": 64
+        },
+        {
+          "id": "G2",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            480,
+            555
+          ],
+          "side": 64
+        },
+        {
+          "id": "G3",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            730,
+            1056
+          ],
+          "side": 65
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            981,
+            555
+          ],
+          "side": 64
+        },
+        {
+          "id": "G5",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1231,
+            1056
+          ],
+          "side": 64
+        },
+        {
+          "id": "G6",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            1481,
+            805
+          ],
+          "side": 64
+        },
+        {
+          "id": "G7",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1731,
+            805
+          ],
+          "side": 64
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            78,
+            535
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            78,
+            785
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            77,
+            824
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            78,
+            1093
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1882,
+            805
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.B",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            284,
+            572,
+            676,
+            1039
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            535,
+            553,
+            926,
+            557
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            785,
+            1054,
+            1177,
+            1058
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G6.A"
+          ],
+          "ink_bounds": [
+            1035,
+            553,
+            1427,
+            788
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.B"
+          ],
+          "ink_bounds": [
+            1285,
+            823,
+            1427,
+            1057
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "G7.A",
+            "G7.B"
+          ],
+          "ink_bounds": [
+            1535,
+            784,
+            1677,
+            827
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "G7.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1786,
+            803,
+            1885,
+            808
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            76,
+            534,
+            426,
+            538
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            76,
+            784,
+            176,
+            788
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            76,
+            823,
+            176,
+            827
+          ]
+        },
+        {
+          "id": "N11",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            76,
+            1073,
+            676,
+            1096
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "redundant wire loop",
+        "same-net cross"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G6.Z within the same electrical net.",
+          "blocking": false
+        },
+        {
+          "code": "same_net_crossing",
+          "detail": "A solid four-way junction on G6.Z joins a single net under the SRS touching/crossing convention.",
+          "blocking": false
+        }
+      ]
+    },
+    "C33": {
+      "page": 33,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            183,
+            807
+          ],
+          "side": 46
+        },
+        {
+          "id": "G2",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            449,
+            807
+          ],
+          "side": 47
+        },
+        {
+          "id": "G3",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            716,
+            807
+          ],
+          "side": 47
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            982,
+            807
+          ],
+          "side": 47
+        },
+        {
+          "id": "G5",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1249,
+            807
+          ],
+          "side": 47
+        },
+        {
+          "id": "G6",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            1516,
+            807
+          ],
+          "side": 47
+        },
+        {
+          "id": "G7",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1783,
+            807
+          ],
+          "side": 47
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            72,
+            794
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            72,
+            821
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            72,
+            878
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            72,
+            920
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1893,
+            695
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1893,
+            807
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            223,
+            806,
+            410,
+            809
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            490,
+            793,
+            677,
+            809
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            756,
+            806,
+            944,
+            809
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A",
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1023,
+            694,
+            1896,
+            809
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.A",
+            "G6.B"
+          ],
+          "ink_bounds": [
+            1289,
+            793,
+            1477,
+            823
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "G7.A",
+            "G7.B"
+          ],
+          "ink_bounds": [
+            1556,
+            793,
+            1744,
+            823
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "G7.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1823,
+            806,
+            1896,
+            809
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            71,
+            793,
+            144,
+            796
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            71,
+            820,
+            144,
+            823
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            71,
+            820,
+            677,
+            880
+          ]
+        },
+        {
+          "id": "N11",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G5.B"
+          ],
+          "ink_bounds": [
+            71,
+            820,
+            1210,
+            922
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "output tap"
+      ],
+      "concerns": []
+    },
+    "C34": {
+      "page": 34,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            230,
+            805
+          ],
+          "side": 64
+        },
+        {
+          "id": "G2",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            480,
+            555
+          ],
+          "side": 64
+        },
+        {
+          "id": "G3",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            730,
+            1056
+          ],
+          "side": 65
+        },
+        {
+          "id": "G4",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            981,
+            555
+          ],
+          "side": 64
+        },
+        {
+          "id": "G5",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1231,
+            1056
+          ],
+          "side": 64
+        },
+        {
+          "id": "G6",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            1481,
+            555
+          ],
+          "side": 64
+        },
+        {
+          "id": "G7",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            1731,
+            1056
+          ],
+          "side": 64
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            78,
+            400
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            78,
+            785
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            77,
+            824
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            78,
+            1093
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1882,
+            555
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1882,
+            1055
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            284,
+            553,
+            676,
+            1039
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            535,
+            553,
+            926,
+            577
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            785,
+            1054,
+            1177,
+            1058
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G6.A",
+            "G6.B"
+          ],
+          "ink_bounds": [
+            1035,
+            534,
+            1427,
+            577
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G7.A",
+            "G7.B"
+          ],
+          "ink_bounds": [
+            1285,
+            1034,
+            1677,
+            1077
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1535,
+            553,
+            1885,
+            557
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "G7.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1786,
+            1054,
+            1885,
+            1058
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            76,
+            399,
+            926,
+            538
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            76,
+            784,
+            176,
+            788
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            76,
+            823,
+            176,
+            827
+          ]
+        },
+        {
+          "id": "N11",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            76,
+            1073,
+            676,
+            1096
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs"
+      ],
+      "concerns": []
+    },
+    "C35": {
+      "page": 35,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            183,
+            807
+          ],
+          "side": 46
+        },
+        {
+          "id": "G2",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            449,
+            807
+          ],
+          "side": 47
+        },
+        {
+          "id": "G3",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            716,
+            807
+          ],
+          "side": 47
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            982,
+            807
+          ],
+          "side": 47
+        },
+        {
+          "id": "G5",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            1249,
+            807
+          ],
+          "side": 47
+        },
+        {
+          "id": "G6",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1516,
+            807
+          ],
+          "side": 47
+        },
+        {
+          "id": "G7",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1783,
+            807
+          ],
+          "side": 47
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            72,
+            807
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            72,
+            878
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            72,
+            920
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            72,
+            962
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1893,
+            807
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            223,
+            793,
+            410,
+            809
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            490,
+            793,
+            677,
+            809
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            756,
+            806,
+            944,
+            809
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            1023,
+            793,
+            1210,
+            809
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.A",
+            "G6.B"
+          ],
+          "ink_bounds": [
+            1289,
+            793,
+            1477,
+            823
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "G7.A",
+            "G7.B"
+          ],
+          "ink_bounds": [
+            1556,
+            793,
+            1744,
+            823
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "G7.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1823,
+            806,
+            1896,
+            809
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            71,
+            806,
+            144,
+            809
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            71,
+            820,
+            410,
+            880
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            71,
+            820,
+            677,
+            922
+          ]
+        },
+        {
+          "id": "N11",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G5.B"
+          ],
+          "ink_bounds": [
+            71,
+            820,
+            1210,
+            964
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs"
+      ],
+      "concerns": []
+    },
+    "C36": {
+      "page": 36,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            209,
+            585
+          ],
+          "side": 57
+        },
+        {
+          "id": "G2",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            430,
+            1026
+          ],
+          "side": 56
+        },
+        {
+          "id": "G3",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            650,
+            585
+          ],
+          "side": 57
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            871,
+            1026
+          ],
+          "side": 56
+        },
+        {
+          "id": "G5",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            1092,
+            806
+          ],
+          "side": 56
+        },
+        {
+          "id": "G6",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1312,
+            806
+          ],
+          "side": 56
+        },
+        {
+          "id": "G7",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1533,
+            806
+          ],
+          "side": 56
+        },
+        {
+          "id": "G8",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1754,
+            806
+          ],
+          "side": 56
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            76,
+            568
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            75,
+            602
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            76,
+            992
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            75,
+            1043
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1887,
+            806
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            257,
+            584,
+            603,
+            588
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            478,
+            1025,
+            824,
+            1029
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            698,
+            584,
+            1045,
+            791
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.B"
+          ],
+          "ink_bounds": [
+            919,
+            821,
+            1045,
+            1028
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.A",
+            "G6.B"
+          ],
+          "ink_bounds": [
+            1140,
+            787,
+            1265,
+            826
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "G7.A",
+            "G7.B"
+          ],
+          "ink_bounds": [
+            1360,
+            787,
+            1486,
+            826
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "G7.Z"
+          ],
+          "loads": [
+            "G8.A"
+          ],
+          "ink_bounds": [
+            1581,
+            805,
+            1706,
+            826
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "G8.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1802,
+            805,
+            1890,
+            809
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            74,
+            567,
+            162,
+            571
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            74,
+            601,
+            162,
+            605
+          ]
+        },
+        {
+          "id": "N11",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            74,
+            991,
+            383,
+            1012
+          ]
+        },
+        {
+          "id": "N12",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            74,
+            1042,
+            383,
+            1046
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "redundant wire loop",
+        "same-net cross"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G5.Z, G6.Z, G7.Z within the same electrical net.",
+          "blocking": false
+        },
+        {
+          "code": "same_net_crossing",
+          "detail": "A solid four-way junction on G5.Z, G6.Z joins a single net under the SRS touching/crossing convention.",
+          "blocking": false
+        }
+      ]
+    },
+    "C37": {
+      "page": 37,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            209,
+            806
+          ],
+          "side": 57
+        },
+        {
+          "id": "G2",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            430,
+            585
+          ],
+          "side": 56
+        },
+        {
+          "id": "G3",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            650,
+            1026
+          ],
+          "side": 57
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            871,
+            585
+          ],
+          "side": 56
+        },
+        {
+          "id": "G5",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1092,
+            1026
+          ],
+          "side": 56
+        },
+        {
+          "id": "G6",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            1312,
+            806
+          ],
+          "side": 56
+        },
+        {
+          "id": "G7",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            1533,
+            806
+          ],
+          "side": 56
+        },
+        {
+          "id": "G8",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1754,
+            806
+          ],
+          "side": 56
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            76,
+            568
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            76,
+            788
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            76,
+            822
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            76,
+            1060
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1887,
+            806
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.B",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            257,
+            601,
+            603,
+            1012
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            478,
+            584,
+            824,
+            588
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            698,
+            1025,
+            1045,
+            1029
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G6.A"
+          ],
+          "ink_bounds": [
+            919,
+            584,
+            1265,
+            791
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.B"
+          ],
+          "ink_bounds": [
+            1140,
+            821,
+            1265,
+            1028
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "G7.A",
+            "G7.B"
+          ],
+          "ink_bounds": [
+            1360,
+            787,
+            1486,
+            826
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "G7.Z"
+          ],
+          "loads": [
+            "G8.A"
+          ],
+          "ink_bounds": [
+            1581,
+            805,
+            1706,
+            826
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "G8.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1802,
+            805,
+            1890,
+            809
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            74,
+            567,
+            383,
+            571
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            74,
+            787,
+            162,
+            791
+          ]
+        },
+        {
+          "id": "N11",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            74,
+            821,
+            162,
+            826
+          ]
+        },
+        {
+          "id": "N12",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            74,
+            1042,
+            603,
+            1063
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "redundant wire loop",
+        "same-net cross"
+      ],
+      "concerns": [
+        {
+          "code": "redundant_closed_wire_route",
+          "detail": "The drawn route makes a closed loop on G6.Z, G7.Z within the same electrical net.",
+          "blocking": false
+        },
+        {
+          "code": "same_net_crossing",
+          "detail": "A solid four-way junction on G6.Z joins a single net under the SRS touching/crossing convention.",
+          "blocking": false
+        }
+      ]
+    },
+    "C38": {
+      "page": 38,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            178,
+            807
+          ],
+          "side": 45
+        },
+        {
+          "id": "G2",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            408,
+            807
+          ],
+          "side": 45
+        },
+        {
+          "id": "G3",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            638,
+            807
+          ],
+          "side": 45
+        },
+        {
+          "id": "G4",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            868,
+            807
+          ],
+          "side": 45
+        },
+        {
+          "id": "G5",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            1098,
+            807
+          ],
+          "side": 45
+        },
+        {
+          "id": "G6",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1328,
+            807
+          ],
+          "side": 45
+        },
+        {
+          "id": "G7",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            1558,
+            807
+          ],
+          "side": 45
+        },
+        {
+          "id": "G8",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1788,
+            807
+          ],
+          "side": 45
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            71,
+            794
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            71,
+            821
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            71,
+            916
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            71,
+            956
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1894,
+            699
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1894,
+            807
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            217,
+            793,
+            371,
+            809
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G3.A"
+          ],
+          "ink_bounds": [
+            446,
+            806,
+            601,
+            809
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.A",
+            "O1.in"
+          ],
+          "ink_bounds": [
+            677,
+            698,
+            1897,
+            809
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.A",
+            "G5.B"
+          ],
+          "ink_bounds": [
+            907,
+            793,
+            1060,
+            823
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G6.A"
+          ],
+          "ink_bounds": [
+            1136,
+            806,
+            1291,
+            809
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "G7.A",
+            "G7.B"
+          ],
+          "ink_bounds": [
+            1366,
+            793,
+            1520,
+            823
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "G7.Z"
+          ],
+          "loads": [
+            "G8.A"
+          ],
+          "ink_bounds": [
+            1597,
+            806,
+            1750,
+            809
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "G8.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1826,
+            806,
+            1897,
+            809
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            70,
+            793,
+            141,
+            796
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            70,
+            820,
+            141,
+            823
+          ]
+        },
+        {
+          "id": "N11",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G2.B"
+          ],
+          "ink_bounds": [
+            70,
+            820,
+            371,
+            918
+          ]
+        },
+        {
+          "id": "N12",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            70,
+            820,
+            830,
+            958
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs",
+        "output tap"
+      ],
+      "concerns": []
+    },
+    "C39": {
+      "page": 39,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            209,
+            806
+          ],
+          "side": 57
+        },
+        {
+          "id": "G2",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            430,
+            585
+          ],
+          "side": 56
+        },
+        {
+          "id": "G3",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            650,
+            1026
+          ],
+          "side": 57
+        },
+        {
+          "id": "G4",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            871,
+            585
+          ],
+          "side": 56
+        },
+        {
+          "id": "G5",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1092,
+            1026
+          ],
+          "side": 56
+        },
+        {
+          "id": "G6",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1312,
+            585
+          ],
+          "side": 56
+        },
+        {
+          "id": "G7",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1533,
+            1026
+          ],
+          "side": 56
+        },
+        {
+          "id": "G8",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            1754,
+            585
+          ],
+          "side": 56
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            76,
+            568
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            76,
+            788
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            76,
+            822
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            76,
+            1060
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1887,
+            585
+          ]
+        },
+        {
+          "id": "O2",
+          "direction": "OUT",
+          "end": [
+            1887,
+            1026
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.B",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            257,
+            601,
+            603,
+            1012
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            478,
+            584,
+            824,
+            588
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G5.A",
+            "G5.B"
+          ],
+          "ink_bounds": [
+            698,
+            1008,
+            1045,
+            1046
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G6.A",
+            "G6.B"
+          ],
+          "ink_bounds": [
+            919,
+            567,
+            1265,
+            605
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G7.A"
+          ],
+          "ink_bounds": [
+            1140,
+            1025,
+            1486,
+            1029
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "G8.A",
+            "G8.B"
+          ],
+          "ink_bounds": [
+            1360,
+            567,
+            1706,
+            605
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "G7.Z"
+          ],
+          "loads": [
+            "O2.in"
+          ],
+          "ink_bounds": [
+            1581,
+            1025,
+            1890,
+            1029
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "G8.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1802,
+            584,
+            1890,
+            588
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            74,
+            567,
+            383,
+            571
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            74,
+            787,
+            162,
+            791
+          ]
+        },
+        {
+          "id": "N11",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G1.B"
+          ],
+          "ink_bounds": [
+            74,
+            821,
+            162,
+            826
+          ]
+        },
+        {
+          "id": "N12",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            74,
+            1042,
+            603,
+            1063
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs"
+      ],
+      "concerns": []
+    },
+    "C40": {
+      "page": 40,
+      "gates": [
+        {
+          "id": "G1",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            178,
+            807
+          ],
+          "side": 45
+        },
+        {
+          "id": "G2",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            408,
+            632
+          ],
+          "side": 45
+        },
+        {
+          "id": "G3",
+          "type": "NAND",
+          "marker_id": 3,
+          "clockwise_deg": 0,
+          "center": [
+            638,
+            983
+          ],
+          "side": 45
+        },
+        {
+          "id": "G4",
+          "type": "OR",
+          "marker_id": 1,
+          "clockwise_deg": 0,
+          "center": [
+            868,
+            807
+          ],
+          "side": 45
+        },
+        {
+          "id": "G5",
+          "type": "AND",
+          "marker_id": 0,
+          "clockwise_deg": 0,
+          "center": [
+            1098,
+            632
+          ],
+          "side": 45
+        },
+        {
+          "id": "G6",
+          "type": "NOR",
+          "marker_id": 4,
+          "clockwise_deg": 0,
+          "center": [
+            1328,
+            983
+          ],
+          "side": 45
+        },
+        {
+          "id": "G7",
+          "type": "XOR",
+          "marker_id": 5,
+          "clockwise_deg": 0,
+          "center": [
+            1558,
+            807
+          ],
+          "side": 45
+        },
+        {
+          "id": "G8",
+          "type": "NOT",
+          "marker_id": 2,
+          "clockwise_deg": 0,
+          "center": [
+            1788,
+            807
+          ],
+          "side": 45
+        }
+      ],
+      "ports": [
+        {
+          "id": "I1",
+          "direction": "IN",
+          "end": [
+            72,
+            524
+          ]
+        },
+        {
+          "id": "I2",
+          "direction": "IN",
+          "end": [
+            72,
+            605
+          ]
+        },
+        {
+          "id": "I3",
+          "direction": "IN",
+          "end": [
+            72,
+            807
+          ]
+        },
+        {
+          "id": "I4",
+          "direction": "IN",
+          "end": [
+            71,
+            1011
+          ]
+        },
+        {
+          "id": "O1",
+          "direction": "OUT",
+          "end": [
+            1894,
+            807
+          ]
+        }
+      ],
+      "nets": [
+        {
+          "id": "N1",
+          "drivers": [
+            "G1.Z"
+          ],
+          "loads": [
+            "G2.B",
+            "G3.A"
+          ],
+          "ink_bounds": [
+            217,
+            644,
+            601,
+            972
+          ]
+        },
+        {
+          "id": "N2",
+          "drivers": [
+            "G2.Z"
+          ],
+          "loads": [
+            "G4.A"
+          ],
+          "ink_bounds": [
+            446,
+            631,
+            830,
+            796
+          ]
+        },
+        {
+          "id": "N3",
+          "drivers": [
+            "G3.Z"
+          ],
+          "loads": [
+            "G4.B"
+          ],
+          "ink_bounds": [
+            677,
+            820,
+            830,
+            985
+          ]
+        },
+        {
+          "id": "N4",
+          "drivers": [
+            "G4.Z"
+          ],
+          "loads": [
+            "G5.B",
+            "G6.A",
+            "G6.B"
+          ],
+          "ink_bounds": [
+            907,
+            644,
+            1291,
+            999
+          ]
+        },
+        {
+          "id": "N5",
+          "drivers": [
+            "G5.Z"
+          ],
+          "loads": [
+            "G7.A"
+          ],
+          "ink_bounds": [
+            1136,
+            631,
+            1520,
+            796
+          ]
+        },
+        {
+          "id": "N6",
+          "drivers": [
+            "G6.Z"
+          ],
+          "loads": [
+            "G7.B"
+          ],
+          "ink_bounds": [
+            1366,
+            820,
+            1520,
+            985
+          ]
+        },
+        {
+          "id": "N7",
+          "drivers": [
+            "G7.Z"
+          ],
+          "loads": [
+            "G8.A"
+          ],
+          "ink_bounds": [
+            1597,
+            806,
+            1750,
+            809
+          ]
+        },
+        {
+          "id": "N8",
+          "drivers": [
+            "G8.Z"
+          ],
+          "loads": [
+            "O1.in"
+          ],
+          "ink_bounds": [
+            1826,
+            806,
+            1897,
+            809
+          ]
+        },
+        {
+          "id": "N9",
+          "drivers": [
+            "I1.out"
+          ],
+          "loads": [
+            "G5.A"
+          ],
+          "ink_bounds": [
+            70,
+            523,
+            1060,
+            620
+          ]
+        },
+        {
+          "id": "N10",
+          "drivers": [
+            "I2.out"
+          ],
+          "loads": [
+            "G2.A"
+          ],
+          "ink_bounds": [
+            70,
+            604,
+            371,
+            620
+          ]
+        },
+        {
+          "id": "N11",
+          "drivers": [
+            "I3.out"
+          ],
+          "loads": [
+            "G1.A"
+          ],
+          "ink_bounds": [
+            70,
+            806,
+            141,
+            809
+          ]
+        },
+        {
+          "id": "N12",
+          "drivers": [
+            "I4.out"
+          ],
+          "loads": [
+            "G3.B"
+          ],
+          "ink_bounds": [
+            70,
+            996,
+            601,
+            1013
+          ]
+        }
+      ],
+      "characteristics": [
+        "branch",
+        "fan-out",
+        "tied inputs"
+      ],
+      "concerns": []
+    }
+  }
+}

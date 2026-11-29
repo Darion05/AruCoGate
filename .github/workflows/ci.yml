@@ -1,0 +1,75 @@
+# CI for AruCoGate.
+#  app-unit-tests   : JVM unit tests for the Android app (netlist, graph, entity name, ViewModel, the P8A-P8B
+#                     seam) and for the p8b-core module (P8B validator and VHDL generator). No GHDL runs here.
+#  recognition-eval : synthetic recognition evaluation (tools/recognition-eval); report is uploaded
+#                     as an artifact and shown in the job summary. It is informational and does not
+#                     fail the build on accuracy: synthetic scenes are not the SRS baseline.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app-unit-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"   # AGP 8.1 + Gradle 8.0.2 wrapper
+      - uses: gradle/actions/setup-gradle@v4   # also validates gradle-wrapper.jar
+      - name: Unit tests (app and p8b-core)
+        run: ./gradlew --no-daemon testDebugUnitTest :p8b-core:test :p8b-harness:test
+      - name: Upload test reports
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unit-test-reports
+          path: |
+            app/build/reports/tests/testDebugUnitTest/
+            p8b-core/build/reports/tests/test/
+
+  recognition-eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: tools/recognition-eval
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/recognition-eval/requirements.txt
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.14.3"   # this tool has no wrapper of its own
+      - name: Install Python deps
+        run: python -m pip install -r requirements.txt
+      - name: Generate synthetic scenes
+        run: python generate_synthetic.py build/synthetic
+      - name: Run recognition evaluation
+        run: gradle --no-daemon run --args="build/report.md build/synthetic dataset/real"
+      - name: Publish report to job summary
+        run: cat build/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recognition-eval-report
+          path: tools/recognition-eval/build/report.md
