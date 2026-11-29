@@ -1,0 +1,167 @@
+{
+  "irVersion": 1,
+  "entityName": "debug_dump",
+  "ports": [
+    {
+      "name": "in_a",
+      "direction": "IN",
+      "width": 1
+    },
+    {
+      "name": "in_b",
+      "direction": "IN",
+      "width": 1
+    },
+    {
+      "name": "in_c",
+      "direction": "IN",
+      "width": 1
+    },
+    {
+      "name": "in_d",
+      "direction": "IN",
+      "width": 1
+    },
+    {
+      "name": "out_z",
+      "direction": "OUT",
+      "width": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node_1",
+      "type": "NOT"
+    },
+    {
+      "id": "node_2",
+      "type": "AND"
+    },
+    {
+      "id": "node_3",
+      "type": "OR"
+    },
+    {
+      "id": "node_4",
+      "type": "NOT"
+    },
+    {
+      "id": "node_5",
+      "type": "NAND"
+    },
+    {
+      "id": "node_6",
+      "type": "XOR"
+    },
+    {
+      "id": "node_7",
+      "type": "NOR"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_1",
+      "sourceNodeId": "PORT:in_a",
+      "sourcePort": "out",
+      "targetNodeId": "node_1",
+      "targetPort": "A",
+      "signalName": "in_a"
+    },
+    {
+      "id": "edge_2",
+      "sourceNodeId": "PORT:in_b",
+      "sourcePort": "out",
+      "targetNodeId": "node_2",
+      "targetPort": "B",
+      "signalName": "in_b"
+    },
+    {
+      "id": "edge_3",
+      "sourceNodeId": "PORT:in_c",
+      "sourcePort": "out",
+      "targetNodeId": "node_3",
+      "targetPort": "B",
+      "signalName": "in_c"
+    },
+    {
+      "id": "edge_4",
+      "sourceNodeId": "PORT:in_d",
+      "sourcePort": "out",
+      "targetNodeId": "node_5",
+      "targetPort": "B",
+      "signalName": "in_d"
+    },
+    {
+      "id": "edge_5",
+      "sourceNodeId": "node_1",
+      "sourcePort": "Z",
+      "targetNodeId": "node_2",
+      "targetPort": "A",
+      "signalName": "sig_1"
+    },
+    {
+      "id": "edge_6",
+      "sourceNodeId": "node_2",
+      "sourcePort": "Z",
+      "targetNodeId": "node_3",
+      "targetPort": "A",
+      "signalName": "sig_2"
+    },
+    {
+      "id": "edge_7",
+      "sourceNodeId": "node_3",
+      "sourcePort": "Z",
+      "targetNodeId": "node_4",
+      "targetPort": "A",
+      "signalName": "sig_3"
+    },
+    {
+      "id": "edge_8",
+      "sourceNodeId": "node_4",
+      "sourcePort": "Z",
+      "targetNodeId": "node_5",
+      "targetPort": "A",
+      "signalName": "sig_4"
+    },
+    {
+      "id": "edge_9",
+      "sourceNodeId": "node_5",
+      "sourcePort": "Z",
+      "targetNodeId": "node_6",
+      "targetPort": "A",
+      "signalName": "sig_5"
+    },
+    {
+      "id": "edge_10",
+      "sourceNodeId": "node_5",
+      "sourcePort": "Z",
+      "targetNodeId": "node_6",
+      "targetPort": "B",
+      "signalName": "sig_5"
+    },
+    {
+      "id": "edge_11",
+      "sourceNodeId": "node_6",
+      "sourcePort": "Z",
+      "targetNodeId": "node_7",
+      "targetPort": "A",
+      "signalName": "sig_6"
+    },
+    {
+      "id": "edge_12",
+      "sourceNodeId": "node_6",
+      "sourcePort": "Z",
+      "targetNodeId": "node_7",
+      "targetPort": "B",
+      "signalName": "sig_6"
+    },
+    {
+      "id": "edge_13",
+      "sourceNodeId": "node_7",
+      "sourcePort": "Z",
+      "targetNodeId": "PORT:out_z",
+      "targetPort": "in",
+      "signalName": "out_z"
+    }
+  ]
+}
