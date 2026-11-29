@@ -1,0 +1,40 @@
+{
+  "irVersion": 1,
+  "entityName": "ref_c03",
+  "ports": [
+    {
+      "name": "in_a",
+      "direction": "IN",
+      "width": 1
+    },
+    {
+      "name": "out_z",
+      "direction": "OUT",
+      "width": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node_1",
+      "type": "NOT"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_1",
+      "sourceNodeId": "node_1",
+      "sourcePort": "Z",
+      "targetNodeId": "PORT:out_z",
+      "targetPort": "in",
+      "signalName": "out_z"
+    },
+    {
+      "id": "edge_2",
+      "sourceNodeId": "PORT:in_a",
+      "sourcePort": "out",
+      "targetNodeId": "node_1",
+      "targetPort": "A",
+      "signalName": "in_a"
+    }
+  ]
+}
