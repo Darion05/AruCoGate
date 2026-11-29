@@ -1,0 +1,41 @@
+Device run of the instrumented test com.arucogate.P8aIndependentWorkflowTest, 28 Nov 2026.
+Run by the owner on their phone; the reported output below is copied here without change to its content
+(only the IR text is shortened to a pointer, see below). Team-reported device run. [READ]
+
+Commit of the installed build: Unknown (not reported). The test source is as committed at the historical test baseline [private commit identifier omitted]; the run was made after
+`gradlew installDebug installDebugAndroidTest`.
+
+Commands (PowerShell):
+  .\gradlew.bat installDebug installDebugAndroidTest
+  adb shell am instrument -w -e class com.arucogate.P8aIndependentWorkflowTest com.arucogate.test/androidx.test.runner.AndroidJUnitRunner
+  adb shell run-as com.arucogate ls files/ir
+
+Output of the instrument command (summary lines verbatim):
+  com.arucogate.P8aIndependentWorkflowTest:
+  P8A independent workflow (compiler = null): still image -> real detector -> approve -> Confirm -> saved IR
+  Device: samsung SM-G991U, Android 15 (API 35)
+  App: com.arucogate
+  Recognised gates: [AND, NOT]
+  Saved IR file: /data/user/0/com.arucogate/files/ir/logic_gates_20261128_162255.json (1179 bytes)
+  IR v1 structure check: passed; content equals the reference circuit
+  vhdl state: null; files/vhdl before: [circuit_20261128_1542.vhd, circuit_20261128_1553.vhd], after: [circuit_20261128_1542.vhd, circuit_20261128_1553.vhd]
+  Not covered: CameraX capture, rotation, screens, touch input, mainViewModelFactory wiring
+  Time: 0.401
+  OK (1 test)
+
+The printed IR text (irVersion 1; entityName p8a_independent_and_not; ports in_a, in_b, out_z; nodes node_1 AND, node_2 NOT; edges
+in_a -> node_1.A, in_b -> node_1.B, node_1.Z -> node_2.A (sig_1), node_2.Z -> out_z) is the reference circuit, identical in content to
+the IR the desktop evaluator produces for the same scene (name differs).
+
+`adb shell run-as com.arucogate ls files/ir` afterwards:
+  logic_gates_20261128_154232.json
+  logic_gates_20261128_155355.json
+  logic_gates_20261128_162255.json
+Two earlier IR files were present and untouched; exactly one new file was added; nothing was deleted. files/vhdl was unchanged.
+
+What this shows: on the phone, with compiler = null, a still image goes through the real detector (OpenCV on the device), review,
+approve and Confirm to a saved IR v1 file that matches the reference circuit, and no VHDL is produced.
+What it does not show: CameraX capture, rotation, screens, touch input, the factory wiring (mainViewModelFactory); that P8B is
+absent from the app (it is on the class path; "not invoked" is shown by the null seam, the null vhdl state and the unchanged
+files/vhdl); real-photograph recognition (the image is synthetic; the phone ran OpenCV 4.14, the desktop evaluator 4.9, and both
+recognised the scene correctly).
