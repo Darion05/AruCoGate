@@ -1,0 +1,16 @@
+c01_single_and exit=0 vhd_files=1
+c02_fanout exit=0 vhd_files=1
+c03_tied_inputs exit=0 vhd_files=1
+c04_tap exit=0 vhd_files=1
+c05_two_wires_one_output exit=0 vhd_files=1
+c06_one_gate_two_outputs exit=0 vhd_files=1
+c07_five_gate_chain exit=0 vhd_files=1
+c08_eight_gate_board exit=0 vhd_files=1
+f1_app_fixture exit=0 vhd_files=1
+f2_p8b_core_fixture exit=0 vhd_files=1
+f3_harness_fixture exit=0 vhd_files=1
+n1_unversioned exit=1 vhd_files=0
+n2_version2 exit=1 vhd_files=0
+n3_null exit=1 vhd_files=0
+n4_string exit=1 vhd_files=0
+n5_float exit=1 vhd_files=0

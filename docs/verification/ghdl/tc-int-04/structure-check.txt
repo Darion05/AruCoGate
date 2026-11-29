@@ -1,0 +1,11 @@
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/c01_single_and.json 
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/c02_fanout.json 
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/c03_tied_inputs.json 
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/c04_tap.json 
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/c05_two_wires_one_output.json 
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/c06_one_gate_two_outputs.json 
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/c07_five_gate_chain.json 
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/c08_eight_gate_board.json 
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/f1_app_fixture.json 
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/f2_p8b_core_fixture.json 
+PASS docs/testing/verification-records/2026-11-27_container_tc-int-04_ir-v1/in/f3_harness_fixture.json 
