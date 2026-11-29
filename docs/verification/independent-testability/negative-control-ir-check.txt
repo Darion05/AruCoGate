@@ -1,0 +1,20 @@
+Negative control for the pixels -> IR check (28 Nov 2026, container). Transcribed from the run output; the temporary change was
+reverted afterwards (it is not in this PR).
+
+Purpose: show the check can fail, and that structural validity alone does not make a recognition correct.
+Temporary mutation of tools/recognition-eval/src/main/kotlin/eval/IrPipelineCheck.kt: after toIrJson, for two scenes the IR text
+was altered into a different but STRUCTURALLY VALID IR:
+  m01_and_not : first gate input pin "A" changed to "B"
+  t02_or      : gate type "OR" changed to "AND"
+
+Result of that run (35 exportable scenes):
+  IR produced                         35 of 35
+  IR v1 structure check passed        35 of 35     <- the wrong IRs are still valid IR v1
+  IR matches the reference circuit    33 of 35
+  Pixels -> IR passed                 33 of 35
+  Failures:
+    m01_and_not: missing in IR: I:node_1.A
+    t02_or: gate types: expected [OR], IR has [AND]
+
+A first attempt at this control altered nothing (its text pattern did not match the pretty-printed IR) and still reported 35 of 35;
+it was discarded and redone as above.

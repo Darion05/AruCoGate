@@ -1,0 +1,42 @@
+{
+  "check": "p8a03",
+  "overall": "FAIL",
+  "finished_utc": "20261127T053434Z",
+  "rows": [
+    {
+      "verdict": "PASS",
+      "name": "no_markers: the photo is rejected with the expected message",
+      "detail": "Capture photo; Captured photo; Hide the text, show only the photo; No gate blocks were found in the photo.; Check that every block is inside the frame, evenly lit and in focus, then retake the photo.; Save debug files"
+    },
+    {
+      "verdict": "PASS",
+      "name": "no_markers: a retake prompt is shown",
+      "detail": ""
+    },
+    {
+      "verdict": "OBSERVED",
+      "name": "no_markers: an Approve button is on screen",
+      "detail": "no"
+    },
+    {
+      "verdict": "FAIL",
+      "name": "unapproved_marker: the photo is rejected with the expected message",
+      "detail": "Capture photo; Captured photo; Hide the text, show only the photo; No gate blocks were found in the photo.; Check that every block is inside the frame, evenly lit and in focus, then retake the photo.; Save debug files"
+    },
+    {
+      "verdict": "PASS",
+      "name": "unapproved_marker: a retake prompt is shown",
+      "detail": ""
+    },
+    {
+      "verdict": "OBSERVED",
+      "name": "unapproved_marker: an Approve button is on screen",
+      "detail": "no"
+    },
+    {
+      "verdict": "PASS",
+      "name": "no circuit file or VHDL was written by either photo",
+      "detail": ""
+    }
+  ]
+}

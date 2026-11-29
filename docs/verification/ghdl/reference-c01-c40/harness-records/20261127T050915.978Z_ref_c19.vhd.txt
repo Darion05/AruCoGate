@@ -1,0 +1,22 @@
+P8B GHDL verification record
+Time (UTC):       20261127T050915.978Z
+File:             work/C19/vhdl/ref_c19.vhd
+File SHA-256:     a70006fcb9d79a8715c9a515d4d50e69ae136592a4caf8e90eb246b1223158ec
+Source IR:        Circuit Graph IR v1, SHA-256 56d7ddf236d623fbf2c211df42fb9da1a3e59aa4f0dbe4827f2d2b359edd14c7
+Top entity:       ref_c19
+GHDL:             /usr/bin/ghdl
+GHDL version:     GHDL 4.1.0 (Ubuntu 4.1.0+dfsg-0ubuntu2.1) [Dunoon edition]
+Time limit:       5.0 s for analysis and elaboration together
+Elapsed:          23 ms
+Result:           PASS
+Diagnostic:       Analysis and elaboration succeeded (VHDL-2008). This does not check the circuit's logic.
+
+Command 1:        /usr/bin/ghdl -a --std=08 --workdir=harness-work/run-1055262558872 harness-work/run-1055262558872/ref_c19.vhd
+Exit code:        0
+Output:
+(none)
+
+Command 2:        /usr/bin/ghdl -e --std=08 --workdir=harness-work/run-1055262558872 ref_c19
+Exit code:        0
+Output:
+(none)

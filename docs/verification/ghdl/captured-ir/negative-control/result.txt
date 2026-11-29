@@ -1,0 +1,9 @@
+engineering__engineering-40-01__C01__attempt-01__20261126_235423: 'Z <= A and B;' -> 'Z <= A or B;'
+$ /usr/bin/ghdl -a ...
+
+$ /usr/bin/ghdl -e ...
+
+$ /usr/bin/ghdl -r ...
+negative-control/tb_debug_dump.vhd:14:5:@2ns:(assertion failure): debug_dump: inputs 01 output out_z expected 0
+ghdl:error: assertion failed
+ghdl:error: simulation failed

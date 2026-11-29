@@ -1,0 +1,86 @@
+AruCoGate debug dump 20261126_233353
+
+FRAMING: the still is cropped to the region the preview showed (since the historical crop update [private commit omitted]). The live analysis
+frame is NOT cropped like that: it is the whole camera frame as CameraX delivers it (its real size and shape
+are in the live section below; the default is 640x480, and a requested 1280x960 may come back as another
+shape). They show different areas, and their pixel sizes differ, so marker sizes and coordinates cannot be
+compared between the two.
+
+== STILL (the exact picture the detector analysed: still_raw.png) ==
+size: 2048 x 850 px
+camera buffer: 4032 x 3024; decoded: 4032 x 3024; cropRect: [0,675][4032,2349]; crop used: [0,675][4032,2349]
+rotation: imageInfo.rotationDegrees=180, display-based=180, rotation used=180
+detection frame size: 2048 x 850 px
+markers: 2, median marker side: 108.6 px (the app needs at least 40 px)
+  marker id 5 (XOR): centre (693.8, 333.5), side 108.6 px
+  marker id 1 (OR): centre (1389.5, 319.5), side 108.0 px
+wire pieces kept by WireDetect: 10 (cyan in still_overlay.png)
+  1: (1188.0, 192.0) -> (1635.7, 183.8)
+  2: (982.0, 302.0) -> (1282.0, 296.0)
+  3: (797.0, 333.0) -> (990.0, 325.0)
+  4: (1194.1, 189.4) -> (1200.0, 298.0)
+  5: (329.0, 595.0) -> (1116.0, 583.0)
+  6: (1094.3, 355.7) -> (1117.0, 582.0)
+  7: (1103.0, 358.0) -> (1291.9, 350.6)
+  8: (390.0, 369.0) -> (586.0, 366.8)
+  9: (405.0, 310.0) -> (594.9, 310.0)
+  10: (1491.0, 318.0) -> (1680.0, 315.0)
+
+== GRAPH (what would be exported) ==
+gates: 2, circuit ports: 5, connections: 6, issues: 0
+
+Connections (the list on the review screen):
+  1: in_a → 1 XOR, pin A
+  2: in_b → 1 XOR, pin B
+  3: in_c → 2 OR, pin B
+  4: 1 XOR → 2 OR, pin A
+  5: 1 XOR → out_z
+  6: 2 OR → out_z1
+
+Edges in detail:
+  edge_1: PORT:in_a.out -> node_1.A, signal in_a, INPUT_PORT, from (405.0, 310.0) to (637.8, 310.8)
+  edge_2: PORT:in_b.out -> node_1.B, signal in_b, INPUT_PORT, from (390.0, 369.0) to (630.8, 358.3)
+  edge_3: PORT:in_c.out -> node_2.B, signal in_c, INPUT_PORT, from (329.0, 595.0) to (1334.5, 343.8)
+  edge_4: node_1.Z -> node_2.A, signal sig_1, GATE_TO_GATE, from (753.3, 332.5) to (1326.5, 297.3)
+  edge_5: node_1.Z -> PORT:out_z.in, signal sig_1, OUTPUT_PORT, from (753.3, 332.5) to (1635.7, 183.8)
+  edge_6: node_2.Z -> PORT:out_z1.in, signal out_z1, OUTPUT_PORT, from (1448.5, 318.5) to (1680.0, 315.0)
+
+Circuit ports:
+  in_a (IN), free end at (405.0, 310.0)
+  in_b (IN), free end at (390.0, 369.0)
+  in_c (IN), free end at (329.0, 595.0)
+  out_z (OUT), free end at (1635.7, 183.8)
+  out_z1 (OUT), free end at (1680.0, 315.0)
+
+ALL issues (the review screen lists only the first few):
+  (none)
+
+== LIVE FRAME at the moment the shutter was pressed (live_raw.png) ==
+size: 1440 x 1080 px
+rotation: imageInfo.rotationDegrees=180, display rotation=3 (270 deg), sensor orientation=90, rotation used=180 (from the display)
+buffer from the camera: 1440 x 1080; cropRect (the region CameraX says the preview shows, in buffer pixels): [0,241][1440,839]; upright frame: 1440 x 1080; region shown by the preview, turned upright: [0.0,241.0][1440.0,839.0]
+analyze() time before this copy: median 52 ms over the last 24 frames (the live hold is 300 ms; below about 150 ms per frame it covers 2 or more frames)
+markers: 2, median marker side: 76.5 px
+wire pieces after the live tracker: 10 (cyan in live_overlay.png)
+  1: (227.2, 661.1) -> (783.6, 653.1)
+  2: (836.1, 380.8) -> (1151.6, 377.1)
+  3: (691.0, 457.8) -> (902.1, 452.6)
+  4: (770.4, 494.3) -> (782.5, 656.1)
+  5: (273.0, 500.1) -> (409.5, 499.8)
+  6: (1049.0, 471.5) -> (1182.0, 471.0)
+  7: (284.0, 459.8) -> (417.3, 456.0)
+  8: (770.0, 496.1) -> (908.0, 492.5)
+  9: (838.2, 379.6) -> (846.8, 452.6)
+  10: (560.1, 476.7) -> (696.0, 472.9)
+
+== DEVICE TIMING (still capture; elapsed nanoseconds) ==
+timing_version=1
+capture_id=ddc15232-1f4a-4ef8-89aa-c2d0ee369edd
+timing_ns.shutter_to_image=1332074896
+timing_ns.still_decode=108749531
+timing_ns.still_crop_rotate_resize=26425312
+timing_ns.still_grayscale=5810313
+timing_ns.aruco_detection=18279687
+timing_ns.wire_detection=70592760
+timing_ns.pin_association_and_graph=1820416
+timing_ns.capture_to_review=1567087343

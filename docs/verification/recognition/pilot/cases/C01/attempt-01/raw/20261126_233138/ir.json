@@ -1,0 +1,53 @@
+{
+  "irVersion": 1,
+  "entityName": "debug_dump",
+  "ports": [
+    {
+      "name": "in_a",
+      "direction": "IN",
+      "width": 1
+    },
+    {
+      "name": "in_b",
+      "direction": "IN",
+      "width": 1
+    },
+    {
+      "name": "out_z",
+      "direction": "OUT",
+      "width": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node_1",
+      "type": "AND"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_1",
+      "sourceNodeId": "PORT:in_a",
+      "sourcePort": "out",
+      "targetNodeId": "node_1",
+      "targetPort": "A",
+      "signalName": "in_a"
+    },
+    {
+      "id": "edge_2",
+      "sourceNodeId": "PORT:in_b",
+      "sourcePort": "out",
+      "targetNodeId": "node_1",
+      "targetPort": "B",
+      "signalName": "in_b"
+    },
+    {
+      "id": "edge_3",
+      "sourceNodeId": "node_1",
+      "sourcePort": "Z",
+      "targetNodeId": "PORT:out_z",
+      "targetPort": "in",
+      "signalName": "out_z"
+    }
+  ]
+}

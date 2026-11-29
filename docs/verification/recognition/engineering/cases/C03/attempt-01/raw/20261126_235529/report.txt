@@ -1,0 +1,58 @@
+AruCoGate debug dump 20261126_235529
+
+FRAMING: the still is cropped to the region the preview showed (since the historical crop update [private commit omitted]). The live analysis
+frame is NOT cropped like that: it is the whole camera frame as CameraX delivers it (its real size and shape
+are in the live section below; the default is 640x480, and a requested 1280x960 may come back as another
+shape). They show different areas, and their pixel sizes differ, so marker sizes and coordinates cannot be
+compared between the two.
+
+== STILL (the exact picture the detector analysed: still_raw.png) ==
+size: 2048 x 850 px
+camera buffer: 4032 x 3024; decoded: 4032 x 3024; cropRect: [0,675][4032,2349]; crop used: [0,675][4032,2349]
+rotation: imageInfo.rotationDegrees=180, display-based=180, rotation used=180
+detection frame size: 2048 x 850 px
+markers: 1, median marker side: 285.0 px (the app needs at least 40 px)
+  marker id 2 (NOT): centre (978.3, 427.3), side 285.0 px
+wire pieces kept by WireDetect: 2 (cyan in still_overlay.png)
+  1: (292.8, 422.0) -> (736.6, 436.2)
+  2: (1220.4, 422.9) -> (1661.6, 416.7)
+
+== GRAPH (what would be exported) ==
+gates: 1, circuit ports: 2, connections: 2, issues: 0
+
+Connections (the list on the review screen):
+  1: in_a → 1 NOT, pin A
+  2: 1 NOT → out_z
+
+Edges in detail:
+  edge_1: PORT:in_a.out -> node_1.A, signal in_a, INPUT_PORT, from (292.8, 422.0) to (836.3, 429.3)
+  edge_2: node_1.Z -> PORT:out_z.in, signal out_z, OUTPUT_PORT, from (1120.3, 425.3) to (1661.6, 416.7)
+
+Circuit ports:
+  in_a (IN), free end at (292.8, 422.0)
+  out_z (OUT), free end at (1661.6, 416.7)
+
+ALL issues (the review screen lists only the first few):
+  (none)
+
+== LIVE FRAME at the moment the shutter was pressed (live_raw.png) ==
+size: 1440 x 1080 px
+rotation: imageInfo.rotationDegrees=180, display rotation=3 (270 deg), sensor orientation=90, rotation used=180 (from the display)
+buffer from the camera: 1440 x 1080; cropRect (the region CameraX says the preview shows, in buffer pixels): [0,241][1440,839]; upright frame: 1440 x 1080; region shown by the preview, turned upright: [0.0,241.0][1440.0,839.0]
+analyze() time before this copy: median 33 ms over the last 31 frames (the live hold is 300 ms; below about 150 ms per frame it covers 2 or more frames)
+markers: 1, median marker side: 201.0 px
+wire pieces after the live tracker: 2 (cyan in live_overlay.png)
+  1: (857.5, 547.3) -> (1164.1, 543.0)
+  2: (201.3, 557.3) -> (514.8, 552.1)
+
+== DEVICE TIMING (still capture; elapsed nanoseconds) ==
+timing_version=1
+capture_id=2d7e0ee7-eb77-474c-8d4b-dfa84556a8a4
+timing_ns.shutter_to_image=1217402708
+timing_ns.still_decode=133133386
+timing_ns.still_crop_rotate_resize=18720157
+timing_ns.still_grayscale=7910260
+timing_ns.aruco_detection=32143229
+timing_ns.wire_detection=33503334
+timing_ns.pin_association_and_graph=355990
+timing_ns.capture_to_review=1451210051

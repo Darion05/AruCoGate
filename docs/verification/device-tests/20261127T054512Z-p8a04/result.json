@@ -1,0 +1,32 @@
+{
+  "check": "p8a04",
+  "overall": "PASS",
+  "finished_utc": "20261127T054637Z",
+  "rows": [
+    {
+      "verdict": "PASS",
+      "name": "review screen shows the detected gates, ports and connections count",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "overlay shows gate types, marker IDs and connections (your judgement; screenshots saved)",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "a Reject action (the Retake button) is available",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "after Reject the app is back at capture (review screen gone)",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "no circuit file was written (the app's ir folder is unchanged)",
+      "detail": "before 22, after 22"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+﻿case,gate_count,attempt,capture_id,recognition,procedure,decision,capture_conditions,notes,timing_reports,differences,evidence
+C01,1,1,7209a259-a1c8-4de9-b178-21bba37b6173,correct,met,correct,met,,1,,cases/C01/attempt-01
+C08,2,1,ddc15232-1f4a-4ef8-89aa-c2d0ee369edd,correct,met,correct,met,,1,,cases/C08/attempt-01
+C12,3,1,2d6764df-4d8c-43a8-a639-072ca85c90fa,correct,met,correct,met,,1,,cases/C12/attempt-01
+C16,4,1,72a291bc-0ff7-4153-accf-ad25775f3779,correct,met,correct,met,,1,,cases/C16/attempt-01
+C24,5,1,4cd91cbb-c0b0-4e2f-b6f5-bc41022ccb9a,correct,met,correct,met,,1,,cases/C24/attempt-01
+C27,6,1,df0e40ea-334d-4044-af70-6cbcab3c1a35,correct,met,correct,met,,1,,cases/C27/attempt-01
+C32,7,1,5a35ee1f-a55c-426d-81fb-6380c92b8e58,correct,met,correct,met,,1,,cases/C32/attempt-01
+C36,8,1,83f15455-9971-44fb-82ef-b2d5f03d6179,correct,met,correct,met,,1,,cases/C36/attempt-01

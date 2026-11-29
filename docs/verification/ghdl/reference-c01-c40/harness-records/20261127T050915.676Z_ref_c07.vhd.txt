@@ -1,0 +1,22 @@
+P8B GHDL verification record
+Time (UTC):       20261127T050915.676Z
+File:             work/C07/vhdl/ref_c07.vhd
+File SHA-256:     2b70511b6e132013bd18b7115615aaa77aa93ced7e946cb9e8c89e9c491bd2e6
+Source IR:        Circuit Graph IR v1, SHA-256 f40887eb380490d95a5ac150cca7639d4e46bf92e13637f3255089dce8cc03ab
+Top entity:       ref_c07
+GHDL:             /usr/bin/ghdl
+GHDL version:     GHDL 4.1.0 (Ubuntu 4.1.0+dfsg-0ubuntu2.1) [Dunoon edition]
+Time limit:       5.0 s for analysis and elaboration together
+Elapsed:          24 ms
+Result:           PASS
+Diagnostic:       Analysis and elaboration succeeded (VHDL-2008). This does not check the circuit's logic.
+
+Command 1:        /usr/bin/ghdl -a --std=08 --workdir=harness-work/run-1054961365283 harness-work/run-1054961365283/ref_c07.vhd
+Exit code:        0
+Output:
+(none)
+
+Command 2:        /usr/bin/ghdl -e --std=08 --workdir=harness-work/run-1054961365283 ref_c07
+Exit code:        0
+Output:
+(none)

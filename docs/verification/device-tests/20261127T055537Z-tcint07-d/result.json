@@ -1,0 +1,37 @@
+{
+  "check": "tcint07-d",
+  "overall": "PASS",
+  "finished_utc": "20261127T055552Z",
+  "rows": [
+    {
+      "verdict": "PASS",
+      "name": "no GHDL-like package installed on the phone",
+      "detail": ""
+    },
+    {
+      "verdict": "OBSERVED",
+      "name": "permissions mentioned for the package",
+      "detail": "android.permission.CAMERA"
+    },
+    {
+      "verdict": "OBSERVED",
+      "name": "base.apk",
+      "detail": "553 entries, sha256 ffc58b223d2a782b..."
+    },
+    {
+      "verdict": "PASS",
+      "name": "no GHDL-like file or bare executable inside the installed package",
+      "detail": ""
+    },
+    {
+      "verdict": "OBSERVED",
+      "name": "process watches from TC-INT-07 A, B, P8A-03, P8A-04",
+      "detail": "7 run(s)"
+    },
+    {
+      "verdict": "PASS",
+      "name": "no GHDL-like process in any earlier watch",
+      "detail": "sampled about every 0.25 s plus adb overhead, so a process shorter than that could be missed; the package listing above and NoGhdlInAppTest carry the conclusion"
+    }
+  ]
+}

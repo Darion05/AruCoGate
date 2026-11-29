@@ -1,0 +1,85 @@
+{
+  "check": "p8a05-faulty",
+  "overall": "PASS",
+  "finished_utc": "20261127T060022Z",
+  "rows": [
+    {
+      "verdict": "PASS",
+      "name": "the review shows fewer or different items than the reference, so the error is visible",
+      "detail": "review {'gates': 2, 'ports': 4, 'connections': 5}, reference {'gates': 2, 'ports': 5, 'connections': 6}"
+    },
+    {
+      "verdict": "PASS",
+      "name": "the review warns that an input has no wire",
+      "detail": "\u2022 Input B of node_2 (OR) has no wire. It will be exported unconnected."
+    },
+    {
+      "verdict": "PASS",
+      "name": "Reject (the Retake button) is available",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "rejecting wrote no circuit file",
+      "detail": "22 IR before, 22 after"
+    }
+  ],
+  "state_before": {
+    "ir": [
+      "logic_gates_20261126_062730.json",
+      "logic_gates_20261126_113752.json",
+      "logic_gates_20261126_120913.json",
+      "logic_gates_20261126_211955.json",
+      "logic_gates_20261126_212249.json",
+      "logic_gates_20261126_212614.json",
+      "logic_gates_20261126_225634.json",
+      "logic_gates_20261126_232142.json",
+      "logic_gates_20261126_233143.json",
+      "logic_gates_20261126_233300.json",
+      "logic_gates_20261126_233358.json",
+      "logic_gates_20261126_233512.json",
+      "logic_gates_20261126_233601.json",
+      "logic_gates_20261126_234058.json",
+      "logic_gates_20261126_234143.json",
+      "logic_gates_20261126_234210.json",
+      "logic_gates_20261126_234305.json",
+      "logic_gates_20261126_234411.json",
+      "logic_gates_20261127_013115.json",
+      "logic_gates_20261127_013305.json",
+      "logic_gates_20261127_014316.json",
+      "logic_gates_20261127_014502.json"
+    ],
+    "vhdl": [
+      "c38.vhd",
+      "c38_2.vhd",
+      "c39.vhd",
+      "circuit_20261126_2256.vhd",
+      "circuit_20261126_2321.vhd",
+      "circuit_20261126_2331.vhd",
+      "circuit_20261126_2332.vhd",
+      "circuit_20261126_2333.vhd",
+      "circuit_20261126_2335.vhd",
+      "circuit_20261126_2335_2.vhd",
+      "circuit_20261126_2340.vhd",
+      "circuit_20261126_2341.vhd",
+      "circuit_20261126_2342.vhd",
+      "circuit_20261126_2343.vhd",
+      "circuit_20261126_2344.vhd",
+      "circuit_20261127_0130.vhd",
+      "circuit_20261127_0143.vhd",
+      "pilot_01.vhd",
+      "pilot_02.vhd",
+      "pilot_04.vhd"
+    ]
+  },
+  "reference_counts": {
+    "gates": 2,
+    "ports": 5,
+    "connections": 6
+  },
+  "faulty_counts": {
+    "gates": 2,
+    "ports": 4,
+    "connections": 5
+  }
+}

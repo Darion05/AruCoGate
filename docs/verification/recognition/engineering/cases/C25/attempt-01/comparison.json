@@ -1,0 +1,325 @@
+{
+  "status": "manual_review",
+  "differences": [
+    "No board projection consistently matches all oriented markers"
+  ],
+  "suggested_map": {},
+  "correspondence": "unverified still geometry",
+  "physical_evidence": {
+    "method": "still-overlay-projective-v1",
+    "status": "insufficient",
+    "proposed_map": {},
+    "complete_proposal": false,
+    "reasons": [
+      "No board projection consistently matches all oriented markers"
+    ],
+    "markers": [
+      {
+        "reported_id": 2,
+        "reported_center_px": [
+          447.0,
+          366.5
+        ],
+        "reported_mean_side_px": 53.5,
+        "outline_px": [
+          [
+            420.97455541136196,
+            340.0
+          ],
+          [
+            475.02656607354015,
+            340.0
+          ],
+          [
+            473.0386485778417,
+            393.0
+          ],
+          [
+            418.9859780369953,
+            393.0
+          ]
+        ],
+        "side_lengths_px": [
+          54.05201066217819,
+          53.0372681797404,
+          54.05267054084641,
+          53.03729291709602
+        ],
+        "printed_id": 2,
+        "corners_tl_tr_br_bl_px": [
+          [
+            420.97455541136196,
+            340.0
+          ],
+          [
+            475.02656607354015,
+            340.0
+          ],
+          [
+            473.0386485778417,
+            393.0
+          ],
+          [
+            418.9859780369953,
+            393.0
+          ]
+        ],
+        "clockwise_deg": 0.0
+      },
+      {
+        "reported_id": 3,
+        "reported_center_px": [
+          763.0,
+          108.3
+        ],
+        "reported_mean_side_px": 52.3,
+        "outline_px": [
+          [
+            736.5059438074842,
+            82.502923332921
+          ],
+          [
+            789.5025706864194,
+            82.49718404042815
+          ],
+          [
+            789.4973786735201,
+            134.0051970097663
+          ],
+          [
+            736.4939400762061,
+            133.99517934985374
+          ]
+        ],
+        "side_lengths_px": [
+          52.99662718970479,
+          51.508013231015866,
+          53.003439543983816,
+          51.49225741607092
+        ],
+        "printed_id": 3,
+        "corners_tl_tr_br_bl_px": [
+          [
+            736.5059438074842,
+            82.502923332921
+          ],
+          [
+            789.5025706864194,
+            82.49718404042815
+          ],
+          [
+            789.4973786735201,
+            134.0051970097663
+          ],
+          [
+            736.4939400762061,
+            133.99517934985374
+          ]
+        ],
+        "clockwise_deg": -0.006204871051453308
+      },
+      {
+        "reported_id": 5,
+        "reported_center_px": [
+          1073.0,
+          633.0
+        ],
+        "reported_mean_side_px": 55.0,
+        "outline_px": [
+          [
+            1045.6190287530937,
+            605.0
+          ],
+          [
+            1100.1001021755335,
+            605.0
+          ],
+          [
+            1099.9760255383303,
+            661.0
+          ],
+          [
+            1045.5677759387306,
+            661.0
+          ]
+        ],
+        "side_lengths_px": [
+          54.48107342243975,
+          56.00013745529469,
+          54.408249599599685,
+          56.000023454021694
+        ],
+        "printed_id": 5,
+        "corners_tl_tr_br_bl_px": [
+          [
+            1045.6190287530937,
+            605.0
+          ],
+          [
+            1100.1001021755335,
+            605.0
+          ],
+          [
+            1099.9760255383303,
+            661.0
+          ],
+          [
+            1045.5677759387306,
+            661.0
+          ]
+        ],
+        "clockwise_deg": 0.0
+      },
+      {
+        "reported_id": 2,
+        "reported_center_px": [
+          1380.5,
+          105.3
+        ],
+        "reported_mean_side_px": 52.8,
+        "outline_px": [
+          [
+            1353.4971846081314,
+            79.50267148646299
+          ],
+          [
+            1407.4945846282312,
+            79.497228543098
+          ],
+          [
+            1407.5057386651986,
+            130.99541722180476
+          ],
+          [
+            1353.5027620677631,
+            131.00493372378975
+          ]
+        ],
+        "side_lengths_px": [
+          53.99740029442442,
+          51.49818988663797,
+          54.00297743594303,
+          51.50226253933346
+        ],
+        "printed_id": 2,
+        "corners_tl_tr_br_bl_px": [
+          [
+            1353.4971846081314,
+            79.50267148646299
+          ],
+          [
+            1407.4945846282312,
+            79.497228543098
+          ],
+          [
+            1407.5057386651986,
+            130.99541722180476
+          ],
+          [
+            1353.5027620677631,
+            131.00493372378975
+          ]
+        ],
+        "clockwise_deg": -0.005775420330792722
+      },
+      {
+        "reported_id": 4,
+        "reported_center_px": [
+          1711.5,
+          632.3
+        ],
+        "reported_mean_side_px": 55.3,
+        "outline_px": [
+          [
+            1682.9518800711662,
+            604.4974108909842
+          ],
+          [
+            1737.9334046828935,
+            604.5025783275078
+          ],
+          [
+            1740.07283617873,
+            660.0
+          ],
+          [
+            1685.041957441304,
+            660.0
+          ]
+        ],
+        "side_lengths_px": [
+          54.981524854557975,
+          55.53864401855512,
+          55.030878737426065,
+          55.54192849746403
+        ],
+        "printed_id": 4,
+        "corners_tl_tr_br_bl_px": [
+          [
+            1682.9518800711662,
+            604.4974108909842
+          ],
+          [
+            1737.9334046828935,
+            604.5025783275078
+          ],
+          [
+            1740.07283617873,
+            660.0
+          ],
+          [
+            1685.041957441304,
+            660.0
+          ]
+        ],
+        "clockwise_deg": 0.00538494166765097
+      }
+    ],
+    "marker_size": {
+      "status": "meets_minimum",
+      "minimum_required_px": 40.0,
+      "shortest_detected_side_px": 51.49225741607092,
+      "outline_tolerance_px": 1.5,
+      "smallest_reported_mean_px": 52.3,
+      "complete_outlines": true
+    },
+    "image_size_px": [
+      2048,
+      850
+    ],
+    "observed_external_endpoints_px": {
+      "PORT:in_a": [
+        315.0,
+        368.0
+      ],
+      "PORT:in_b": [
+        326.0,
+        78.0
+      ],
+      "PORT:in_c": [
+        304.0,
+        669.0
+      ],
+      "PORT:in_d": [
+        299.0,
+        771.0
+      ],
+      "PORT:out_z": [
+        1824.0,
+        104.0
+      ],
+      "PORT:out_z1": [
+        1848.0,
+        633.0
+      ]
+    }
+  },
+  "requires_operator_mapping": true,
+  "recognition": "manual_review",
+  "procedure": "met",
+  "decision": "manual_review",
+  "capture_conditions": "met",
+  "notes": "Operator confirmed conditions for this block in watch-attestation-0001.json.",
+  "capture_id": "eab567a9-6e82-4b1c-b138-6c423716f36f",
+  "timing_reports": 0
+}

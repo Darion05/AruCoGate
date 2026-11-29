@@ -1,0 +1,41 @@
+﻿case,gate_count,attempt,capture_id,recognition,procedure,decision,capture_conditions,notes,timing_reports,differences,evidence
+C01,1,1,0b62fa4a-d74a-42c6-bc68-7c609ae0378c,correct,met,correct,met,,0,,cases/C01/attempt-01
+C02,1,1,08f7eee8-8152-4f5e-8ab0-4952c63586d7,correct,met,correct,met,,0,,cases/C02/attempt-01
+C03,1,1,2d7e0ee7-eb77-474c-8d4b-dfa84556a8a4,correct,met,correct,met,,0,,cases/C03/attempt-01
+C04,1,1,cf5fffb4-9d43-4f00-a41d-0bee0c434cb7,correct,met,correct,met,,0,,cases/C04/attempt-01
+C05,1,1,d6fd8e78-97ec-4db8-8b63-efa31cc66ec4,correct,met,correct,met,,0,,cases/C05/attempt-01
+C06,2,1,6069b00f-f225-40ef-9270-f84f7526197c,correct,met,correct,met,,0,,cases/C06/attempt-01
+C07,2,1,bc4c2463-df2a-4fb5-99cc-5886ddc6c02d,correct,met,correct,met,,0,,cases/C07/attempt-01
+C08,2,1,59a66331-ce6c-43e1-bd07-94eefabdfe10,correct,met,correct,met,,0,,cases/C08/attempt-01
+C09,2,1,6007945c-094d-4116-8ac3-c93822ade5d1,correct,met,correct,met,,0,,cases/C09/attempt-01
+C10,2,1,00702603-8368-4337-a2a8-5753788f6665,correct,met,correct,met,,0,,cases/C10/attempt-01
+C11,3,1,762ad230-155c-4483-8578-07269cf1b23f,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C11/attempt-01
+C12,3,1,40f120d3-766b-411e-8625-efbbb17c687b,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C12/attempt-01
+C13,3,1,454d6298-be6b-40b3-b5ec-57c473e6f00a,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C13/attempt-01
+C14,3,1,eb516701-c156-47b0-b26c-46d1f87bd050,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C14/attempt-01
+C15,3,1,17aaf904-c7f0-4401-91d4-3abe0f2d54bf,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C15/attempt-01
+C16,4,1,e3572594-950e-4e07-968d-76d0beefee29,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C16/attempt-01
+C17,4,1,02f3d118-9ae0-4512-bced-64a8493db96a,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C17/attempt-01
+C18,4,1,b38cf073-238e-44ec-a426-2ee53fe17594,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C18/attempt-01
+C19,4,1,8daf3679-ac68-4909-902b-6aafda51a63a,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C19/attempt-01
+C20,4,1,c10d4037-7a05-4485-bf25-d14135a4861e,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C20/attempt-01
+C21,5,1,16fe5b49-5f9e-4251-b422-98a646cc5c8f,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C21/attempt-01
+C22,5,1,74ffc5cd-7a7c-41f9-acac-f03bbe4f2e3b,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C22/attempt-01
+C23,5,1,14d741aa-70f8-4b3a-b644-50f10950aa72,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C23/attempt-01
+C24,5,1,15c5e6ea-f937-48fe-8a7e-fd49b1993392,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C24/attempt-01
+C25,5,1,eab567a9-6e82-4b1c-b138-6c423716f36f,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C25/attempt-01
+C26,6,1,3a50dfa7-1ebc-4cf8-8df9-4e75125f0166,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C26/attempt-01
+C27,6,1,44dcd227-7e2d-4ed1-bb65-b4a554dfebd1,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C27/attempt-01
+C28,6,1,d20e8de6-dd21-4305-b9eb-48834c35ac67,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C28/attempt-01
+C29,6,1,993333b8-ce02-4f66-95cf-7c17bfc9134e,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C29/attempt-01
+C30,6,1,ae4e83e3-5f9a-484b-a753-0f071a9ebd57,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C30/attempt-01
+C31,7,1,0dabdaaf-cd22-4b31-b59d-2533b4a109a7,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C31/attempt-01
+C32,7,1,a82b1c5a-fe83-48ab-9e91-cf21be2772cc,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C32/attempt-01
+C33,7,1,9acde576-8a2b-44da-b37b-42f8bc018f66,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C33/attempt-01
+C34,7,1,d4cbe1b7-58f9-4589-b50e-98c39b66a0d1,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C34/attempt-01
+C35,7,1,1a9260de-4a44-4ca0-a89d-24c5345a4426,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C35/attempt-01
+C36,8,1,c4a72b37-e208-4974-a0f7-739723e87bcc,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C36/attempt-01
+C37,8,1,4f9dbcf0-70cd-47e7-b4f0-aff3d0c5eb9e,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C37/attempt-01
+C38,8,1,1f89206f-fd17-4e5c-bd68-cda337980e23,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C38/attempt-01
+C39,8,1,44bdc46e-a11e-4cb0-9211-9987e63b2600,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C39/attempt-01
+C40,8,1,8a631456-81db-40fd-9f32-e6f1346d980c,correct,met,correct,met,Operator confirmed conditions for this block in watch-attestation-0001.json.,0,,cases/C40/attempt-01

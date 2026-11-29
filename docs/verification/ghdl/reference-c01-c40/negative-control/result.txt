@@ -1,0 +1,9 @@
+C01: 'Z <= A and B;' -> 'Z <= A or B;'
+$ /usr/bin/ghdl -a ...
+
+$ /usr/bin/ghdl -e ...
+
+$ /usr/bin/ghdl -r ...
+negative-control/tb_ref_c01.vhd:14:5:@2ns:(assertion failure): ref_c01: inputs 01 output out_z expected 0
+ghdl:error: assertion failed
+ghdl:error: simulation failed

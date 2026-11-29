@@ -1,0 +1,80 @@
+{
+  "check": "preflight",
+  "overall": "PASS",
+  "finished_utc": "20261127T052340Z",
+  "rows": [
+    {
+      "verdict": "OBSERVED",
+      "name": "device",
+      "detail": "SM-G991U, Android 15 (API 35), airplane mode 0"
+    },
+    {
+      "verdict": "PASS",
+      "name": "AruCoGate is installed",
+      "detail": ""
+    },
+    {
+      "verdict": "PASS",
+      "name": "installed build is debuggable (needed to read the app's private files)",
+      "detail": ""
+    },
+    {
+      "verdict": "OBSERVED",
+      "name": "files saved in the app",
+      "detail": "18 IR, 18 VHDL"
+    }
+  ],
+  "device": {
+    "model": "SM-G991U",
+    "android": "15",
+    "api": "35",
+    "airplane_mode": "0",
+    "debuggable": true,
+    "version_name": "1.0",
+    "apk_sha256": {
+      "base.apk": "ffc58b223d2a782bb6ec1db3be95ccfd266358aa054c96be3ed7265cd4e2e240"
+    },
+    "saved_files": {
+      "ir": [
+        "logic_gates_20261126_062730.json",
+        "logic_gates_20261126_113752.json",
+        "logic_gates_20261126_120913.json",
+        "logic_gates_20261126_211955.json",
+        "logic_gates_20261126_212249.json",
+        "logic_gates_20261126_212614.json",
+        "logic_gates_20261126_225634.json",
+        "logic_gates_20261126_232142.json",
+        "logic_gates_20261126_233143.json",
+        "logic_gates_20261126_233300.json",
+        "logic_gates_20261126_233358.json",
+        "logic_gates_20261126_233512.json",
+        "logic_gates_20261126_233601.json",
+        "logic_gates_20261126_234058.json",
+        "logic_gates_20261126_234143.json",
+        "logic_gates_20261126_234210.json",
+        "logic_gates_20261126_234305.json",
+        "logic_gates_20261126_234411.json"
+      ],
+      "vhdl": [
+        "c38.vhd",
+        "c38_2.vhd",
+        "c39.vhd",
+        "circuit_20261126_2256.vhd",
+        "circuit_20261126_2321.vhd",
+        "circuit_20261126_2331.vhd",
+        "circuit_20261126_2332.vhd",
+        "circuit_20261126_2333.vhd",
+        "circuit_20261126_2335.vhd",
+        "circuit_20261126_2335_2.vhd",
+        "circuit_20261126_2340.vhd",
+        "circuit_20261126_2341.vhd",
+        "circuit_20261126_2342.vhd",
+        "circuit_20261126_2343.vhd",
+        "circuit_20261126_2344.vhd",
+        "pilot_01.vhd",
+        "pilot_02.vhd",
+        "pilot_04.vhd"
+      ]
+    }
+  }
+}

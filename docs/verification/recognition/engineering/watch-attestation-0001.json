@@ -1,0 +1,6 @@
+{
+  "recorded_utc": "2026-11-27T04:07:03+00:00",
+  "scope": "Subsequent captures collected in this watch block without a reported deviation.",
+  "operator_attestation": "Shared setup meets the capture conditions. I will check each photograph's framing, angle and sharpness, and report deviations before saving debug files.",
+  "numeric_marker_size": "Checked on each captured still by the collector."
+}
