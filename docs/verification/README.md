@@ -11,6 +11,13 @@ Selected historical verification records for AruCoGate, collected 26–28 Novemb
 | GHDL | [Reference C01–C40](ghdl/reference-c01-c40/results.md), [Captured IR verification](ghdl/captured-ir/results.md) |
 | Release | [Final regression and signed-release report](release-verification/README.md) |
 
+## Additional device and integration evidence
+
+- [Device test execution records and screenshots](device-tests/README.md).
+- [Engineering per-circuit results](recognition/engineering/results.csv) and [pilot per-circuit results](recognition/pilot/results.csv). References to individual case directories in these historical CSV files are original relative paths and may not resolve in the public selection.
+- [TC-INT-04 compile outcomes](ghdl/tc-int-04/compile-results.txt), [structure checks](ghdl/tc-int-04/structure-check.txt) and [negative control](ghdl/tc-int-04/structure-check-negative-control.txt).
+- [P8B branch fixture outcomes](ghdl/p8b-branch-fixtures/results.md), [captured-IR harness output](ghdl/captured-ir/harness-verify.txt) and [reference negative control](ghdl/reference-c01-c40/negative-control/result.txt).
+
 ## Scope and limitations
 
 - Synthetic scenes, physical recognition, offline reference-circuit verification and release regression are separate evidence categories. The physical pilot reuses eight arrangements from the engineering set; it is not an independent arrangement sample.
@@ -24,4 +31,4 @@ Selected historical verification records for AruCoGate, collected 26–28 Novemb
 
 The engineering recognition summary omits three fields containing internal approval correspondence and its chat attribution. Classification, thresholds, dataset hash, manager-confirmation status and measured results are retained. The release report replaces its private baseline commit identifier with a placeholder and clarifies the repository reference. Other records in this initial collection are copied as supplied, with their measurements and conclusions unchanged.
 
-This initial collection does not include raw device system logs, installed-app lists, private academic submissions, screenshots or the remaining individual test artifacts. The original evidence remains unchanged in the private project repository. Further evidence requires individual privacy screening before publication.
+This public collection excludes raw device system logs, installed-app lists and private academic submissions. Some individual artifacts are still absent. See the device evidence index for screenshot coverage and the known missing image. The original evidence remains unchanged in the private project repository. Further evidence requires individual privacy screening before publication.
